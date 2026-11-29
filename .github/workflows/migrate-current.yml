@@ -1,0 +1,196 @@
+name: One-shot current prerelease migration
+
+on:
+  push:
+    branches:
+      - prerelease/current-refresh
+
+permissions:
+  contents: write
+
+concurrency:
+  group: current-prerelease-migration
+  cancel-in-progress: false
+
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify fixed base and unchanged main
+        run: |
+          git fetch origin main --depth=1
+          test "$(git rev-parse origin/main)" = "601806cfcb96923c397b293322993c594b11097f"
+          git merge-base --is-ancestor 601806cfcb96923c397b293322993c594b11097f HEAD
+      - name: Restore versioned archive and install current prerelease
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import hashlib, subprocess, io
+
+          BASE = '601806cfcb96923c397b293322993c594b11097f'
+          PAYLOAD = 'GitHub_предрелиз_пакет.zip'
+          PAYLOAD_SHA = '84dea061ff60fa65e8e6f4ca4b2070803ba4c941f02fe50ee85ab15ca91a7193'
+          PDF_SHA = 'b99fb25d398e6392f10316b232af3bd1929b645d27cd3325778624edf1a280e9'
+          repo = Path.cwd()
+
+          def run(*args):
+              subprocess.run(args, cwd=repo, check=True)
+
+          def old_files():
+              return subprocess.check_output(
+                  ['git', 'ls-tree', '-r', '--name-only', BASE],
+                  cwd=repo, text=True
+              ).splitlines()
+
+          def old_bytes(path):
+              return subprocess.check_output(
+                  ['git', 'show', BASE + ':' + path], cwd=repo
+              )
+
+          def destination(old):
+              if old == 'LICENSE':
+                  return old
+              if old.startswith('current/'):
+                  return 'archive/r28-review/' + old[len('current/'):]
+              if old == '.github/workflows/prerelease.yml':
+                  return 'archive/r28-review/ci/prerelease.yml'
+              if old == '.github/workflows/ci.yml':
+                  return 'archive/code/v10.6/repository/ci.yml'
+              if old == '.gitignore':
+                  return 'archive/code/v10.6/repository/.gitignore'
+              if old == 'Bimetric_Code_Archive_v10.6.txt':
+                  return 'archive/code/v10.6/Bimetric_Code_Archive_v10.6.txt'
+              if old == 'Bimetric_Code_Archive_v13.3.txt':
+                  return 'archive/code/v13.3/Bimetric_Code_Archive_v13.3.txt'
+              if old in {'BAO_Blindness_v21.5.md', 'BAO_Blindness_v21.6.md'}:
+                  version = 'v21.5' if 'v21.5' in old else 'v21.6'
+                  return 'archive/' + version + '/' + old
+              if old in {
+                  'BAO_Blindness_v28.0_public_draft.md',
+                  'BAO_Blindness_v28.0_public_draft.pdf',
+                  'BAO_Blindness_v28.0_public_draft_release.zip',
+                  'RELEASE_MANIFEST_v28.0.txt',
+                  'RELEASE_NOTES_v28.0.1.md',
+                  'RELEASE_NOTES_v28.0.md',
+                  'CHANGELOG.md',
+                  'PUBLISHING.md',
+                  'REPRODUCIBILITY.md',
+                  'ZENODO_METADATA.md'
+              }:
+                  return 'archive/v28.0/' + old
+              if old in {'Fig3_theta_scan.png', 'FigD1_SNe_reference_sensitivity.png'}:
+                  return 'archive/v28.0/figures/' + old
+              if old == 'README.md':
+                  return 'archive/v28.0/README.root_v28.0.md'
+              if old == 'CITATION.cff':
+                  return 'archive/v28.0/CITATION.root_v28.0.cff'
+              if old.startswith(('bimetric/', 'probes/', 'tests/', 'verification/', 'data/')) or old in {
+                  'Makefile', 'requirements.txt', 'canonical_numbers.json'
+              }:
+                  return 'archive/code/v10.6/repository/' + old
+              raise RuntimeError('Unmapped base path: ' + old)
+
+          payload_bytes = Path(PAYLOAD).read_bytes()
+          if hashlib.sha256(payload_bytes).hexdigest() != PAYLOAD_SHA:
+              raise RuntimeError('Uploaded payload SHA-256 mismatch')
+
+          with ZipFile(io.BytesIO(payload_bytes)) as z:
+              if z.testzip() is not None or len(z.namelist()) != 186:
+                  raise RuntimeError('Payload CRC or file-count mismatch')
+              names = z.namelist()
+              for name in names:
+                  p = Path(name)
+                  if p.is_absolute() or '..' in p.parts:
+                      raise RuntimeError('Unsafe payload path: ' + name)
+
+          files = old_files()
+          if len(files) != 114:
+              raise RuntimeError(f'Unexpected base file count: {len(files)}')
+          mapping = {old: destination(old) for old in files}
+
+          for old in files:
+              if old != 'LICENSE':
+                  run('git', 'rm', '-f', '-q', '--', old)
+
+          for old, new in mapping.items():
+              if old == 'LICENSE':
+                  continue
+              target = repo / new
+              target.parent.mkdir(parents=True, exist_ok=True)
+              target.write_bytes(old_bytes(old))
+
+          with ZipFile(io.BytesIO(payload_bytes)) as z:
+              for name in names:
+                  target = repo / name
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  target.write_bytes(z.read(name))
+
+          run('git', 'rm', '-f', '-q', '--', PAYLOAD)
+          migration = repo / '.github/workflows/migrate-current.yml'
+          if migration.exists():
+              migration.unlink()
+          run('git', 'add', '-A')
+
+          for old, new in mapping.items():
+              target = repo / new
+              if not target.is_file() or target.read_bytes() != old_bytes(old):
+                  raise RuntimeError('Archive byte mismatch: ' + old + ' -> ' + new)
+
+          with ZipFile(io.BytesIO(payload_bytes)) as z:
+              for name in names:
+                  if not (repo / name).is_file() or (repo / name).read_bytes() != z.read(name):
+                      raise RuntimeError('Current payload mismatch: ' + name)
+
+          if hashlib.sha256(
+              (repo / 'H-M_Anchor_Decomposed_prerelease.pdf').read_bytes()
+          ).hexdigest() != PDF_SHA:
+              raise RuntimeError('Current PDF SHA-256 mismatch')
+
+          for forbidden in [
+              '*.docx',
+              'Dnevnik_Alicy_2026-10-10_rev55.md',
+              'Dnevnik_Alicy_2026-10-10_rev59.md',
+              'Rabochiy_zhurnal_2026-10-10_rev55.md',
+              'Rabochiy_zhurnal_2026-10-10_rev59.md'
+          ]:
+              if list(repo.rglob(forbidden)):
+                  raise RuntimeError('Forbidden file present: ' + forbidden)
+
+          for folder in ['current', 'archive']:
+              lines = (repo / folder / 'MANIFEST.sha256').read_text().splitlines()
+              for line in lines:
+                  want, name = line.split('  ', 1)
+                  got = hashlib.sha256((repo / folder / name).read_bytes()).hexdigest()
+                  if got != want:
+                      raise RuntimeError(f'Manifest mismatch: {folder}/{name}')
+
+          for line in (repo / 'SHA256SUMS.txt').read_text().splitlines():
+              want, name = line.split('  ', 1)
+              if hashlib.sha256((repo / name).read_bytes()).hexdigest() != want:
+                  raise RuntimeError('Root checksum mismatch: ' + name)
+
+          root_files = sorted(p.name for p in repo.iterdir() if p.is_file())
+          expected = [
+              '.gitignore',
+              'CITATION.cff',
+              'H-M_Anchor_Decomposed_prerelease.pdf',
+              'LICENSE',
+              'README.md',
+              'SHA256SUMS.txt'
+          ]
+          if root_files != expected:
+              raise RuntimeError('Unexpected root files: ' + repr(root_files))
+
+          print('MIGRATION QA PASS: 114 base files preserved; 186 payload files verified')
+          print('CURRENT PDF:', PDF_SHA)
+          PY
+      - name: Commit and push only the verified migration
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh current prerelease and organize versioned archive"
+          git push origin HEAD:prerelease/current-refresh
