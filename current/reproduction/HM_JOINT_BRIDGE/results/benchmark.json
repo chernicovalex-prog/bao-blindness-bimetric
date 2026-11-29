@@ -1,0 +1,238 @@
+{
+  "schema": "hm_joint_bridge_v1",
+  "stage": "benchmark",
+  "scientific_status": "FOCUSED_COMPARATOR_NOT_HM_REPRODUCTION",
+  "mcmc": false,
+  "source_sha256": {
+    "CANDIDATE_A/src/core.py": "6636ea2520b5eaa5f9f6718cd7594c4bd77f918e9959a7e79c8a0876ad7735ae",
+    "CANDIDATE_A/src/probes/cmb.py": "2e3610718c6de1e5c5a0c83b149ed75a68fa376aee560d200e3f63882afe81c0",
+    "CANDIDATE_A/src/probes/bao.py": "790ac9b4fe8b0efb61d715a4d6d4f03b9eab43a9f00c7191c92a273e3489075e",
+    "CANDIDATE_A/src/probes/sne.py": "f5b32a12c5e9af4bc208ff3f9654574e6c22a7d72666c33b5bc2a20ae404af48",
+    "HM_JOINT_BRIDGE/hm_joint_bridge.py": "09ce9aa88e77f7c0d9f7874363bd8aa7a9563589ae36dc2b1419b559593bf0c1",
+    "HM_JOINT_BRIDGE/merge_workers.py": "843cb6e7494257e70284c192d9d92d72232a0ae5a82e0c7de6da8b71d7c59b52",
+    "HM_JOINT_BRIDGE/FROZEN_JOINT_SPEC.md": "82f13c93c394bccecf75c38f506bae1ced8520bafe86db8040c96a70c91cd787"
+  },
+  "data_sha256": {
+    "CANDIDATE_A/data/desi_gaussian_bao_ALL_GCcomb_mean.txt": "e181b1107474b2e262221ba8115c06bb4d3bc7f0dc6af704620c355d78aae106",
+    "CANDIDATE_A/data/desi_gaussian_bao_ALL_GCcomb_cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+    "CANDIDATE_A/data/Pantheon+SH0ES.dat": "fae093350078bab9a23a25c8919367e46f4cad8d447e2d449f6dee66e1663cb4",
+    "CANDIDATE_A/data/Pantheon+SH0ES_STAT+SYS.cov": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc"
+  },
+  "best": {
+    "original_start": [
+      0.687,
+      0.02236
+    ],
+    "start": [
+      0.687,
+      0.02236
+    ],
+    "x": [
+      0.6868702932543302,
+      0.022358341875193616
+    ],
+    "evaluation_x": [
+      0.6868702932543302,
+      0.022358341875193616,
+      0.699,
+      6.1
+    ],
+    "fixed_benchmark": true,
+    "fun": 1223.6558875933201,
+    "success": true,
+    "status": 0,
+    "message": "Optimization terminated successfully.",
+    "nit": 55,
+    "nfev": 113,
+    "seconds": 9.55224323272705,
+    "resume_note": null,
+    "result": {
+      "model": "bimetric",
+      "theta": 6.1,
+      "OL": 0.699,
+      "mFP_H0": 25.0,
+      "alpha": 0.0,
+      "beta": 3.0,
+      "h": 0.6868702932543302,
+      "wb": 0.022358341875193616,
+      "Om": 0.30302776940201,
+      "parts": {
+        "CMB": 0.03131720751448565,
+        "BAO": 11.753654037854927,
+        "SNe": 1211.8709163479507
+      },
+      "total": 1223.6558875933201,
+      "cmb_vector": [
+        1.7503488143139152,
+        301.7571294935383,
+        0.022358341875193616
+      ]
+    }
+  },
+  "runs": [
+    {
+      "original_start": [
+        0.687,
+        0.02236
+      ],
+      "start": [
+        0.687,
+        0.02236
+      ],
+      "x": [
+        0.6868702932543302,
+        0.022358341875193616
+      ],
+      "evaluation_x": [
+        0.6868702932543302,
+        0.022358341875193616,
+        0.699,
+        6.1
+      ],
+      "fixed_benchmark": true,
+      "fun": 1223.6558875933201,
+      "success": true,
+      "status": 0,
+      "message": "Optimization terminated successfully.",
+      "nit": 55,
+      "nfev": 113,
+      "seconds": 9.55224323272705,
+      "resume_note": null,
+      "result": {
+        "model": "bimetric",
+        "theta": 6.1,
+        "OL": 0.699,
+        "mFP_H0": 25.0,
+        "alpha": 0.0,
+        "beta": 3.0,
+        "h": 0.6868702932543302,
+        "wb": 0.022358341875193616,
+        "Om": 0.30302776940201,
+        "parts": {
+          "CMB": 0.03131720751448565,
+          "BAO": 11.753654037854927,
+          "SNe": 1211.8709163479507
+        },
+        "total": 1223.6558875933201,
+        "cmb_vector": [
+          1.7503488143139152,
+          301.7571294935383,
+          0.022358341875193616
+        ]
+      }
+    },
+    {
+      "original_start": [
+        0.6869,
+        0.02237
+      ],
+      "start": [
+        0.6869,
+        0.02237
+      ],
+      "x": [
+        0.6868703281064977,
+        0.022358342726963576
+      ],
+      "evaluation_x": [
+        0.6868703281064977,
+        0.022358342726963576,
+        0.699,
+        6.1
+      ],
+      "fixed_benchmark": true,
+      "fun": 1223.6558875939652,
+      "success": true,
+      "status": 0,
+      "message": "Optimization terminated successfully.",
+      "nit": 60,
+      "nfev": 130,
+      "seconds": 10.551599740982056,
+      "resume_note": null,
+      "result": {
+        "model": "bimetric",
+        "theta": 6.1,
+        "OL": 0.699,
+        "mFP_H0": 25.0,
+        "alpha": 0.0,
+        "beta": 3.0,
+        "h": 0.6868703281064977,
+        "wb": 0.022358342726963576,
+        "Om": 0.3030277695458848,
+        "parts": {
+          "CMB": 0.031335714783055635,
+          "BAO": 11.753635531231327,
+          "SNe": 1211.8709163479507
+        },
+        "total": 1223.6558875939652,
+        "cmb_vector": [
+          1.7503488150180952,
+          301.757123011018,
+          0.022358342726963576
+        ]
+      }
+    },
+    {
+      "original_start": [
+        0.69,
+        0.0224
+      ],
+      "start": [
+        0.69,
+        0.0224
+      ],
+      "x": [
+        0.6868702817775678,
+        0.022358335188420054
+      ],
+      "evaluation_x": [
+        0.6868702817775678,
+        0.022358335188420054,
+        0.699,
+        6.1
+      ],
+      "fixed_benchmark": true,
+      "fun": 1223.6558875963287,
+      "success": true,
+      "status": 0,
+      "message": "Optimization terminated successfully.",
+      "nit": 62,
+      "nfev": 124,
+      "seconds": 10.127543449401855,
+      "resume_note": null,
+      "result": {
+        "model": "bimetric",
+        "theta": 6.1,
+        "OL": 0.699,
+        "mFP_H0": 25.0,
+        "alpha": 0.0,
+        "beta": 3.0,
+        "h": 0.6868702817775678,
+        "wb": 0.022358335188420054,
+        "Om": 0.3030277693546322,
+        "parts": {
+          "CMB": 0.031341834762831956,
+          "BAO": 11.75362941361515,
+          "SNe": 1211.8709163479507
+        },
+        "total": 1223.6558875963287,
+        "cmb_vector": [
+          1.7503488143060395,
+          301.7571250327405,
+          0.022358335188420054
+        ]
+      }
+    }
+  ],
+  "resume_notes": [
+    null,
+    null,
+    null
+  ],
+  "worker_tags": [
+    "benchmark_fixed_0",
+    "benchmark_fixed_1",
+    "benchmark_fixed_2"
+  ],
+  "merge_rule": "minimum total chi2 among completed converged workers"
+}

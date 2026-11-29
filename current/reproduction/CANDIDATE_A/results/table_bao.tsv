@@ -1,0 +1,24 @@
+# scan | Delta chi^2 | Om_bim | Om_lcdm
+baseline	0.17923	0.30439	0.29727
+(alpha,beta) min	0.17910	-	-
+(alpha,beta) max	0.17935	-	-
+degenerate (-1,1)	NO_FINITE_BRANCH	-	-
+m_FP=15	0.17972	0.30441	-
+m_FP=25	0.17923	0.30439	-
+m_FP=45	0.17917	0.30439	-
+m_FP=100	0.17917	0.30438	-
+m_FP=1000	0.17917	0.30438	-
+m_FP=10000	0.17917	0.30438	-
+m_FP=100000	0.17917	0.30438	-
+theta=6.1 self-consistent	0.17923	0.30439	-
+theta=6.1 fixed-Om	0.17923	-	-
+theta=10.0 self-consistent	0.17895	0.31033	-
+theta=10.0 fixed-Om	0.00176	-	-
+theta=15.0 self-consistent	0.17844	0.32261	-
+theta=15.0 fixed-Om	0.98470	-	-
+theta=20.0 self-consistent	0.17781	0.34092	-
+theta=20.0 fixed-Om	5.59913	-	-
+theta=25.0 self-consistent	0.17717	0.36658	-
+theta=25.0 fixed-Om	17.75389	-	-
+theta=31.5 self-consistent	0.17666	0.41433	-
+theta=31.5 fixed-Om	55.29991	-	-

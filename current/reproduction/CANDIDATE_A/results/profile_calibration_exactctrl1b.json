@@ -1,0 +1,55 @@
+{
+  "N": 10,
+  "seed": 20261118,
+  "seeds": [
+    20261118
+  ],
+  "theta": 6.1,
+  "OL_true": 0.699,
+  "grid_mode": "fine",
+  "statistic_mode": "quadratic_vertex_plus_cubic_spline_at_true",
+  "covariance_scheme": "canonical: noise ~ N(0, C), chi2 uses C^{-1} (as in probes/*.py)",
+  "cmb_linbias_real": 0.0,
+  "OL_grid": [
+    0.662,
+    0.666,
+    0.67,
+    0.674,
+    0.678,
+    0.682,
+    0.686,
+    0.69,
+    0.694,
+    0.698,
+    0.699,
+    0.702,
+    0.706,
+    0.71,
+    0.714,
+    0.718,
+    0.722,
+    0.726,
+    0.73,
+    0.734,
+    0.738
+  ],
+  "grid_spacing": 0.004,
+  "coverage_dchi1": 0.8,
+  "coverage_dchi384": 1.0,
+  "dchi_true_quantiles": {
+    "0.5": 0.6754,
+    "0.68": 0.7459,
+    "0.9": 1.7363,
+    "0.95": 1.9209
+  },
+  "argmin_mean": 0.69675,
+  "argmin_quantiles": {
+    "0.16": 0.6919,
+    "0.5": 0.6952,
+    "0.84": 0.7039
+  },
+  "segment_start": 10,
+  "segment_end": 20,
+  "exact_stream": true,
+  "exact_stream_tag": "exactctrl1b"
+}

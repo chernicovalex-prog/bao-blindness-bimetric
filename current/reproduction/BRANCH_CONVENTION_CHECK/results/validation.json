@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "run_id": "BRANCH_CONVENTION_CHECK_R1",
+  "cases": 5,
+  "unique_positive_root_all_cases": true,
+  "root_enumeration_vs_solver": "PASS",
+  "dy_dln_a_positive": "PASS",
+  "cmb_join_one_sided_continuity": "PASS",
+  "resume_without_recompute": "PASS",
+  "attempt1": "FAILED_TEST_METHOD: finite-offset continuity probe; preserved; one-sided limits fixed without tolerance relaxation",
+  "result_sha256": "fb4f127a995846bdf61c2342f2eaf67657b1e83a57c17ad3a284ef80d9619a63",
+  "scientific_pass": false
+}

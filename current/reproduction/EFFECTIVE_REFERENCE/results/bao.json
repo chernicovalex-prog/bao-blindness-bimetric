@@ -1,0 +1,83 @@
+{
+  "Om_bim": 0.30439171968447415,
+  "Om_lcdm": 0.29727162003506535,
+  "audit_fixed_true_density": {
+    "bim_minus_fixed": -0.4857375336043148,
+    "chi2": 10.94356983755351,
+    "f": 29.685363104118444,
+    "message": "Solution found.",
+    "success": true
+  },
+  "baseline_gate_pass": true,
+  "chi2_bim": 10.457832303949194,
+  "chi2_lcdm": 10.278600706625717,
+  "delta_chi2": 0.1792315973234775,
+  "references": {
+    "R1": {
+      "chi2": 10.458290560044095,
+      "density_shift": 0.1796898534183775,
+      "f": 29.60729762581429,
+      "message": "Solution found.",
+      "shape_residual": -0.0004582560949000225,
+      "success": true
+    },
+    "R2": {
+      "chi2": 10.458515916347547,
+      "density_shift": 0.1799152097218304,
+      "f": 29.607236435958857,
+      "message": "Solution found.",
+      "shape_residual": -0.0006836123983529063,
+      "success": true
+    }
+  },
+  "residuals": {
+    "R1": {
+      "max_at_z": 2.07,
+      "max_relative_z_le_2_33": -2.2791380054972803e-05,
+      "relative_at_z12": 0.0036444802401967833,
+      "relative_at_z4_25": -4.909061266850729e-07,
+      "relative_at_z5": 3.4365352528839745e-05,
+      "sign_change_roots": [
+        4.26597050510361
+      ]
+    },
+    "R3": {
+      "max_at_z": 2.33,
+      "max_relative_z_le_2_33": 1.4117854998997864e-06,
+      "relative_at_z12": 0.003670093519442411,
+      "relative_at_z5": 5.964190641908758e-05
+    },
+    "delta_approximation": [
+      {
+        "approximation": 0.0004882048480993874,
+        "exact": 0.00048820442580743695,
+        "ratio_exact_over_approx": 0.9999991350107397,
+        "z": 0.0
+      },
+      {
+        "approximation": 0.01803489300995702,
+        "exact": 0.018026580771907663,
+        "ratio_exact_over_approx": 0.9995391024474185,
+        "z": 2.33
+      },
+      {
+        "approximation": 0.0706978240289859,
+        "exact": 0.07019686567068584,
+        "ratio_exact_over_approx": 0.9929140908481897,
+        "z": 4.25
+      },
+      {
+        "approximation": 0.10554542200289034,
+        "exact": 0.10386846187539012,
+        "ratio_exact_over_approx": 0.9841114839878673,
+        "z": 5.0
+      },
+      {
+        "approximation": 1.0748605519975718,
+        "exact": 0.5570325026021744,
+        "ratio_exact_over_approx": 0.5182369950845799,
+        "z": 12.0
+      }
+    ]
+  }
+}

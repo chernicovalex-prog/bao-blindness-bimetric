@@ -1,0 +1,221 @@
+\begin{thebibliography}{32}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Hassan and Rosen(2012)]{Hassan2012}
+S.~F. Hassan and Rachel~A. Rosen.
+\newblock Bimetric gravity from ghost-free massive gravity.
+\newblock \emph{JHEP}, 02:\penalty0 126, 2012.
+\newblock \doi{10.1007/JHEP02(2012)126}.
+
+\bibitem[von Strauss et~al.(2012)von Strauss, Schmidt-May, Enander,
+  M{\"o}rtsell, and Hassan]{vonStrauss2012}
+Mikael von Strauss, Angnis Schmidt-May, Jonas Enander, Edvard M{\"o}rtsell, and
+  S.~F. Hassan.
+\newblock Cosmological solutions in bimetric gravity and their observational
+  tests.
+\newblock \emph{JCAP}, 03:\penalty0 042, 2012.
+\newblock \doi{10.1088/1475-7516/2012/03/042}.
+
+\bibitem[Comelli et~al.(2012)Comelli, Crisostomi, Nesti, and Pilo]{Comelli2012}
+D.~Comelli, M.~Crisostomi, F.~Nesti, and L.~Pilo.
+\newblock Frw cosmology in ghost free massive gravity from bigravity.
+\newblock \emph{JHEP}, 03:\penalty0 067, 2012.
+\newblock \doi{10.1007/JHEP03(2012)067}.
+\newblock Erratum: JHEP 06 (2012) 020.
+
+\bibitem[Bassi et~al.(2023)Bassi, Adil, Rajvanshi, and Sen]{Bassi2023}
+Ajay Bassi, Shahnawaz~A. Adil, Manvendra~Pratap Rajvanshi, and Anjan~A. Sen.
+\newblock Cosmological evolution in bimetric gravity: Observational constraints
+  and {LSS} signatures.
+\newblock \emph{Eur. Phys. J. C}, 83:\penalty0 525, 2023.
+\newblock \doi{10.1140/epjc/s10052-023-11707-4}.
+
+\bibitem[H{\"o}g{\aa}s and M{\"o}rtsell(2025)]{Hogas2025}
+Marcus H{\"o}g{\aa}s and Edvard M{\"o}rtsell.
+\newblock Bimetric gravity improves the fit to {DESI} {BAO} and eases the
+  {H}ubble tension.
+\newblock \emph{Phys. Rev. D}, 112:\penalty0 103515, 2025.
+\newblock \doi{10.1103/zz5k-kzzk}.
+
+\bibitem[H{\"o}g{\aa}s and M{\"o}rtsell(2021{\natexlab{a}})]{Hogas2021}
+Marcus H{\"o}g{\aa}s and Edvard M{\"o}rtsell.
+\newblock Constraints on bimetric gravity. part i. analytical constraints.
+\newblock \emph{JCAP}, 05:\penalty0 001, 2021{\natexlab{a}}.
+\newblock \doi{10.1088/1475-7516/2021/05/001}.
+
+\bibitem[K{\"o}nnig(2015)]{Konnig2015}
+Frank K{\"o}nnig.
+\newblock Higuchi ghosts and gradient instabilities in bimetric gravity.
+\newblock \emph{Phys. Rev. D}, 91:\penalty0 104019, 2015.
+\newblock \doi{10.1103/PhysRevD.91.104019}.
+
+\bibitem[L{\"u}ben et~al.(2020)L{\"u}ben, Schmidt-May, and Smirnov]{Luben2020}
+Marvin L{\"u}ben, Angnis Schmidt-May, and Juri Smirnov.
+\newblock Vainshtein screening in bimetric cosmology.
+\newblock \emph{Phys. Rev. D}, 102:\penalty0 123529, 2020.
+\newblock \doi{10.1103/PhysRevD.102.123529}.
+
+\bibitem[{DESI Collaboration}(2025{\natexlab{a}})]{DESI2025a}
+{DESI Collaboration}.
+\newblock {DESI} {DR2} results {II}: Measurements of baryon acoustic
+  oscillations and cosmological constraints.
+\newblock \emph{Phys. Rev. D}, 112:\penalty0 083515, 2025{\natexlab{a}}.
+\newblock \doi{10.1103/tr6y-kpc6}.
+
+\bibitem[{DESI Collaboration}(2025{\natexlab{b}})]{DESI2025b}
+{DESI Collaboration}.
+\newblock {DESI} {DR2} results {I}: Baryon acoustic oscillations from the
+  {L}yman alpha forest.
+\newblock \emph{Phys. Rev. D}, 112:\penalty0 083514, 2025{\natexlab{b}}.
+\newblock \doi{10.1103/2wwn-xjm5}.
+
+\bibitem[Eisenstein et~al.(2005)]{Eisenstein2005}
+Daniel~J. Eisenstein et~al.
+\newblock Detection of the baryon acoustic peak in the large-scale correlation
+  function of {SDSS} luminous red galaxies.
+\newblock \emph{Astrophys. J.}, 633:\penalty0 560, 2005.
+\newblock \doi{10.1086/466512}.
+
+\bibitem[Pan et~al.(2024)Pan, Huterer, Andrade-Oliveira, and Avestruz]{Pan2024}
+Jiaming Pan, Dragan Huterer, Felipe Andrade-Oliveira, and Camille Avestruz.
+\newblock Compressed baryon acoustic oscillation analysis is robust to
+  modified-gravity models.
+\newblock \emph{JCAP}, 06:\penalty0 051, 2024.
+\newblock \doi{10.1088/1475-7516/2024/06/051}.
+
+\bibitem[Dwivedi and H{\"o}g{\aa}s(2024)]{DwivediHogas2024}
+Shobhit Dwivedi and Marcus H{\"o}g{\aa}s.
+\newblock {2D BAO} vs. {3D BAO}: Solving the {Hubble} tension with bimetric
+  cosmology.
+\newblock \emph{Universe}, 10\penalty0 (11):\penalty0 406, 2024.
+\newblock \doi{10.3390/universe10110406}.
+
+\bibitem[Brout et~al.(2022)]{Brout2022}
+Dillon Brout et~al.
+\newblock The {P}antheon+ analysis: Cosmological constraints.
+\newblock \emph{Astrophys. J.}, 938:\penalty0 110, 2022.
+\newblock \doi{10.3847/1538-4357/ac8e04}.
+
+\bibitem[Scolnic et~al.(2022)]{Scolnic2022}
+Dan Scolnic et~al.
+\newblock The {P}antheon+ analysis: The full data set and light-curve release.
+\newblock \emph{Astrophys. J.}, 938:\penalty0 113, 2022.
+\newblock \doi{10.3847/1538-4357/ac8b7a}.
+
+\bibitem[Bansal and Huterer(2025)]{Bansal2025}
+Prakhar Bansal and Dragan Huterer.
+\newblock Expansion-history preferences of {DESI} {DR2} and external data.
+\newblock \emph{Phys. Rev. D}, 112:\penalty0 023528, 2025.
+\newblock \doi{10.1103/zypq-s6nl}.
+
+\bibitem[Srivastav et~al.(2026)Srivastav, Bansal, and Huterer]{CMBComp2026}
+Amogh Srivastav, Prakhar Bansal, and Dragan Huterer.
+\newblock {CMBComp}: A simple and accurate compressed {CMB} likelihood for dark
+  energy, curvature, and massive neutrinos.
+\newblock \emph{arXiv preprint arXiv:2606.18455}, 2026.
+
+\bibitem[Hu and Sugiyama(1996)]{HuSugiyama1996}
+Wayne Hu and Naoshi Sugiyama.
+\newblock Small scale cosmological perturbations: An analytic approach.
+\newblock \emph{Astrophys. J.}, 471:\penalty0 542, 1996.
+\newblock \doi{10.1086/177989}.
+
+\bibitem[{Planck Collaboration}(2016)]{Planck2015XIV}
+{Planck Collaboration}.
+\newblock Planck 2015 results. {XIV}. dark energy and modified gravity.
+\newblock \emph{Astron. Astrophys.}, 594:\penalty0 A14, 2016.
+\newblock \doi{10.1051/0004-6361/201525814}.
+
+\bibitem[Pedrotti et~al.(2026)Pedrotti, Giar{\`e}, Cheng, and
+  Di~Valentino]{Pedrotti2026}
+Davide Pedrotti, William Giar{\`e}, Hanyu Cheng, and Eleonora Di~Valentino.
+\newblock When, why, and how {CMB} compression fails.
+\newblock \emph{arXiv preprint arXiv:2610.08728}, 2026.
+
+\bibitem[Kunz(2009)]{Kunz2009}
+Martin Kunz.
+\newblock Degeneracy between the dark components resulting from the fact that
+  gravity only measures the total energy-momentum tensor.
+\newblock \emph{Phys. Rev. D}, 80:\penalty0 123001, 2009.
+\newblock \doi{10.1103/PhysRevD.80.123001}.
+
+\bibitem[Elgar{\o}y and Multam{\"a}ki(2007)]{Elgaroy2007}
+{\O}ystein Elgar{\o}y and Tuomas Multam{\"a}ki.
+\newblock On using the cosmic microwave background shift parameter in tests of
+  models of dark energy.
+\newblock \emph{Astron. Astrophys.}, 471:\penalty0 65, 2007.
+\newblock \doi{10.1051/0004-6361:20077292}.
+
+\bibitem[H{\"o}g{\aa}s and M{\"o}rtsell(2021{\natexlab{b}})]{Hogas2021b}
+Marcus H{\"o}g{\aa}s and Edvard M{\"o}rtsell.
+\newblock Constraints on bimetric gravity. part ii. observational constraints.
+\newblock \emph{JCAP}, 05:\penalty0 002, 2021{\natexlab{b}}.
+\newblock \doi{10.1088/1475-7516/2021/05/002}.
+
+\bibitem[Johnson and Terrana(2015)]{Johnson2015}
+Matthew~C. Johnson and Alexandra Terrana.
+\newblock Tensor modes in bigravity: primordial to present.
+\newblock \emph{Phys. Rev. D}, 92:\penalty0 044001, 2015.
+\newblock \doi{10.1103/PhysRevD.92.044001}.
+
+\bibitem[Amendola et~al.(2015)Amendola, K{\"o}nnig, Martinelli, Pettorino, and
+  Zumalac{\'a}rregui]{Amendola2015}
+Luca Amendola, Frank K{\"o}nnig, Matteo Martinelli, Valeria Pettorino, and
+  Miguel Zumalac{\'a}rregui.
+\newblock Surfing gravitational waves: can bigravity survive growing tensor
+  modes?
+\newblock \emph{JCAP}, 05:\penalty0 052, 2015.
+\newblock \doi{10.1088/1475-7516/2015/05/052}.
+
+\bibitem[Caravano et~al.(2021)Caravano, L{\"u}ben, and Weller]{Caravano2021}
+Alessandro Caravano, Marvin L{\"u}ben, and Jochen Weller.
+\newblock Combining cosmological and local bounds on bimetric theory.
+\newblock \emph{JCAP}, 09:\penalty0 035, 2021.
+\newblock \doi{10.1088/1475-7516/2021/09/035}.
+
+\bibitem[K{\"o}nnig et~al.(2014)K{\"o}nnig, Akrami, Amendola, Motta, and
+  Solomon]{Konnig2014}
+Frank K{\"o}nnig, Yashar Akrami, Luca Amendola, Mariele Motta, and Adam~R.
+  Solomon.
+\newblock Stable and unstable cosmological models in bimetric massive gravity.
+\newblock \emph{Phys. Rev. D}, 90:\penalty0 124014, 2014.
+\newblock \doi{10.1103/PhysRevD.90.124014}.
+
+\bibitem[Akrami et~al.(2015)Akrami, Hassan, K{\"o}nnig, Schmidt-May, and
+  Solomon]{Akrami2015}
+Yashar Akrami, S.~F. Hassan, Frank K{\"o}nnig, Angnis Schmidt-May, and Adam~R.
+  Solomon.
+\newblock Bimetric gravity is cosmologically viable.
+\newblock \emph{Phys. Lett. B}, 748:\penalty0 37, 2015.
+\newblock \doi{10.1016/j.physletb.2015.06.062}.
+
+\bibitem[K{\"u}hnel(2013)]{Kuhnel2013}
+Florian K{\"u}hnel.
+\newblock Instability of certain bimetric and massive-gravity theories.
+\newblock \emph{Phys. Rev. D}, 88:\penalty0 064024, 2013.
+\newblock \doi{10.1103/PhysRevD.88.064024}.
+
+\bibitem[H{\"o}g{\aa}s et~al.(2020)H{\"o}g{\aa}s, Torsello, and
+  M{\"o}rtsell]{Hogas2020stab}
+Marcus H{\"o}g{\aa}s, Francesco Torsello, and Edvard M{\"o}rtsell.
+\newblock On the stability of bimetric structure formation.
+\newblock \emph{JCAP}, 04:\penalty0 046, 2020.
+\newblock \doi{10.1088/1475-7516/2020/04/046}.
+
+\bibitem[{Planck Collaboration}(2020)]{Planck2018}
+{Planck Collaboration}.
+\newblock Planck 2018 results. {VI}. cosmological parameters.
+\newblock \emph{Astron. Astrophys.}, 641:\penalty0 A6, 2020.
+\newblock \doi{10.1051/0004-6361/201833910}.
+
+\bibitem[H{\"o}g{\aa}s and M{\"o}rtsell(2021{\natexlab{c}})]{Hogas2021BBN}
+Marcus H{\"o}g{\aa}s and Edvard M{\"o}rtsell.
+\newblock Constraints on bimetric gravity from {Big Bang} nucleosynthesis.
+\newblock \emph{JCAP}, 11:\penalty0 001, 2021{\natexlab{c}}.
+\newblock \doi{10.1088/1475-7516/2021/11/001}.
+
+\end{thebibliography}

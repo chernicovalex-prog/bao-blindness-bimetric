@@ -1,0 +1,37 @@
+{
+  "Omega_L": 0.86,
+  "base_bao_delta": 722.2657821104888,
+  "base_section": "grid_2D_ext",
+  "base_sne_delta": 151.46808423101902,
+  "cmb": {
+    "CMB": 139.71045739182915,
+    "Om": 0.1860472262766129,
+    "Omega_L": 0.86,
+    "h": 0.9194110155659247,
+    "h_upper": 0.94,
+    "message": "Optimization terminated successfully.",
+    "new_boundary_contact": false,
+    "nfev": 180,
+    "nit": 88,
+    "status": 0,
+    "success": true,
+    "wb": 0.021278628199911415
+  },
+  "elapsed_seconds": 56.840808153152466,
+  "fingerprints": {
+    "accepted_profile_sha256": "302daa3fa056f46dc0ec2797c99ec7a9209b4dae2e1b635a282142aed817e8a4",
+    "base_anchor_sha256": "d9c8da81acef986ab834c8f20795184c67bfb0692147f854356f1bf5f2b7676a",
+    "environment_sha256": "c4e83801ca0c4742aab2fef9f96a9c9a67feb4dcc6a1ece5ee247f333fa63027",
+    "hboundary_script_sha256": "1ef5b854503e83aa70db4466fbed973fc7a5cd0157f26877b68ebb26800f4d2d",
+    "protocol_sha256": "9a89729108c879074232a7f45ef7a97f10e7edafce8cd470755a1f254b956ef8",
+    "script_sha256": "94e20a669fee2aa1fb532c8f7edc4d6b5bb451561184c1074bc8bd4cd3317786"
+  },
+  "new_cmb_delta": 139.71045739182915,
+  "new_joint_delta": 1013.4443237333369,
+  "previous_cmb_delta": 2782.283050210448,
+  "previous_joint_delta": 3656.0169165519555,
+  "run_id": "THETA30_GRID_REFIT_R1",
+  "status": "COMPLETE",
+  "success": true,
+  "theta": 30.0
+}

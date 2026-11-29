@@ -1,0 +1,123 @@
+{
+  "article_modified": false,
+  "bounded": {
+    "message": "Solution found.",
+    "nfev": 11,
+    "nit": 11,
+    "status": 0,
+    "success": true
+  },
+  "bounded_point": {
+    "Omega_L": 0.8378279458472028,
+    "absolute_chi2": {
+      "BAO": 474.2366439180981,
+      "CMB": 367.7158048377994,
+      "SNe": 1516.3829885460436
+    },
+    "cmb_fit": {
+      "Om": 0.21555956171268373,
+      "canonical_abs_difference": 0.0,
+      "canonical_chi2": 367.7158048377994,
+      "chi2": 367.7158048377994,
+      "final_simplex_chi2": 367.7158048377994,
+      "h": 0.879999999999999,
+      "message": "Optimization terminated successfully.",
+      "nfev": 268,
+      "nit": 137,
+      "status": 0,
+      "success": true,
+      "wb": 0.02058734706153898
+    },
+    "decomposition_identity": "PASS",
+    "delta_chi2": {
+      "BAO": 463.9580432114724,
+      "CMB": 367.7158048377994,
+      "SNe": 113.46202420070767
+    },
+    "joint_absolute": 2358.335437301941,
+    "joint_delta": 945.1358722499795,
+    "success": true
+  },
+  "current_minus_reviewer": -19.224333221356574,
+  "elapsed_seconds": 170.12108087539673,
+  "fingerprints": {
+    "environment_sha256": "f3acca25bff88e561d06817e287e94ae5cc3226d244ec9d0f3d524400e7b0f7d",
+    "inputs_sha256": "da146e09ccf4d3671d141c7dbcc98a433a4f225d7b523f52ca0debdfee789443",
+    "protocol_sha256": "979b269698771296e53e16efdaa6430fceb403e5b7391b889f0f7aa6a6307241",
+    "script_sha256": "7769f5d5a1a0ea597c187661dd5683e62cf463d57d0f1db7dba53781676e3e4c"
+  },
+  "points": {
+    "current": {
+      "Omega_L": 0.8378279674394584,
+      "absolute_chi2": {
+        "BAO": 474.2368517075092,
+        "CMB": 367.7155635104306,
+        "SNe": 1516.3830220885575
+      },
+      "cmb_fit": {
+        "Om": 0.2155595329022267,
+        "canonical_abs_difference": 0.0,
+        "canonical_chi2": 367.7155635104306,
+        "chi2": 367.7155635104306,
+        "final_simplex_chi2": 367.7155635104306,
+        "h": 0.8799999999999943,
+        "message": "Optimization terminated successfully.",
+        "nfev": 224,
+        "nit": 120,
+        "status": 0,
+        "success": true,
+        "wb": 0.02058734706143232
+      },
+      "decomposition_identity": "PASS",
+      "delta_chi2": {
+        "BAO": 463.9582510008835,
+        "CMB": 367.7155635104306,
+        "SNe": 113.46205774322152
+      },
+      "joint_absolute": 2358.335437306497,
+      "joint_delta": 945.1358722545356,
+      "success": true
+    },
+    "reviewer": {
+      "Omega_L": 0.8399,
+      "absolute_chi2": {
+        "BAO": 494.5264038527757,
+        "CMB": 363.402291568517,
+        "SNe": 1519.6310751065612
+      },
+      "cmb_fit": {
+        "Om": 0.2127948210284096,
+        "canonical_abs_difference": 0.0,
+        "canonical_chi2": 363.402291568517,
+        "chi2": 363.402291568517,
+        "final_simplex_chi2": 363.402291568517,
+        "h": 0.879999999999999,
+        "message": "Optimization terminated successfully.",
+        "nfev": 262,
+        "nit": 140,
+        "status": 0,
+        "success": true,
+        "wb": 0.02029129068220273
+      },
+      "decomposition_identity": "PASS",
+      "delta_chi2": {
+        "BAO": 484.24780314615,
+        "CMB": 363.402291568517,
+        "SNe": 116.71011076122522
+      },
+      "joint_absolute": 2377.5597705278537,
+      "joint_delta": 964.3602054758921,
+      "success": true
+    }
+  },
+  "references": {
+    "bao": 10.278600706625717,
+    "cmb": 3.8790482603591707e-16,
+    "sne": 1402.920964345336
+  },
+  "run_id": "THETA30_REFIT_R1",
+  "scientific_pass": false,
+  "status": "COMPLETE",
+  "success": true,
+  "theta": 30.0
+}

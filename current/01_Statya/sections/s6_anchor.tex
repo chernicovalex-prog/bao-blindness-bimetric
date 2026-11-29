@@ -1,0 +1,50 @@
+\section{Profiling the anchor}\label{sec:anchor}
+
+The fixed-anchor results do not by themselves distinguish a property of the model from a property of the chosen point. For each $\phi=(\theta,\OL)$ we therefore compute
+\begin{equation}
+S(\phi)=\sum_{i\in\{\mathrm{BAO,SNe,CMB}\}}
+\left[\chi_i^2(\phi)-\chi^2_{i,\mathrm{ref}}\right],
+\label{eq:composite}
+\end{equation}
+where each reference is the minimum of the corresponding flat \LCDM{} fit. This is a descriptive sum of heterogeneous per-probe references, not a joint likelihood. At the benchmark, $S=0.179+2.936+0.000170=3.115$. The mixed radiation and closure conventions shift the sum by less than $0.02$.
+
+\subsection{Profile at the benchmark angle}
+At $\theta=6.1\deg$, the fine-grid minima are $\OL\simeq0.704$ for BAO, $0.700$ for CMB and $0.668$ for SNe. Moving to the SNe-preferred region would reduce their penalty to $0.0007$, but would increase BAO and CMB to $14.28$ and $18.19$, respectively. The benchmark thus sits near a compromise between competing pulls, not at a SNe optimum.
+
+The refined profile gives a vertex $\OL^*=0.6976$ with $S=3.046$. The benchmark is $0.07$ above this one-dimensional vertex and $0.14$ above the global scanned minimum below. Interpolated $\Delta S=1$ and $\Delta S=3.84$ bands are $[0.692,0.703]$ and $[0.687,0.708]$. A 2000-realisation synthetic calibration at the benchmark-as-truth point gives coverages $68.3\%$ and $95.35\%$; this is a Monte Carlo calibration of the stated statistic, not a general proof of Wilks coverage. Detailed grids, the offset control and the exact-versus-linear CMB check are given in Appendix~\ref{app:anchor-details}, including Fig.~\ref{fig:anchorprofile}.
+
+\subsection{Profile across the mixing angle}
+The per-$\theta$ profile is shown in Fig.~\ref{fig:anchorplane} and Table~\ref{tab:thetaprofile}. It has a broad minimum $S=2.98$ near $\theta=5\deg$, $\OL^*=0.6951$. The profiled benchmark-angle point gives $3.046$, and the adopted benchmark gives $3.115$. The GR-side value $3.91$ at $\theta=0.5\deg$ lies only about $0.9$ above the minimum, so the residual inter-probe floor is not a unique failure of quartic closure.
+
+The valley shifts to larger $\OL$ as $\theta$ grows. At fixed $\OL$, however, BAO and SNe are nearly independent of $\theta$: for $\OL=0.699$, their values change only from $0.1792$ to $0.1767$ and from $2.9357$ to $2.9383$ between $6.1\deg$ and $30\deg$. Under the adopted $\lambda=0$ map, CMB therefore drives the angular drift. The valley represents protocol-dependent inter-probe tension, not a free dark-degeneracy direction. Its penalty reaches $114.64$ at $18.3\deg$, $435.72$ at $25\deg$ and $944.50$ at $30\deg$. At $(12.2\deg,0.7197)$, the latter decomposition is BAO $4.17$ / SNe $8.53$ / CMB $7.20$. The $30\deg$ profile is
+\begin{equation}
+\OL=0.83986913,\qquad S=944.504793,
+\end{equation}
+with BAO $483.940342$, SNe $116.661281$ and CMB $343.903170$. BAO is then the largest single contributor, with SNe subdominant.
+
+For the $\theta=30\deg$ grid, the upper bound on the nested CMB fit coordinate is $h<1.10$. The profile minimum is unchanged when recomputed with this bound. These broad fit coordinates are not interpreted as physical $H_0$ estimates.
+
+\begin{table}[t]
+\centering\small
+\caption{Per-$\theta$ minima of the summed per-probe $\Dchi$ over $\OL$ under the adopted $\lambda=0$ CMB protocol. The $6.1\deg$ row is the profiled anchor at the benchmark angle, not the adopted benchmark.}\label{tab:thetaprofile}
+\begin{tabular}{@{}rrl@{}}
+\toprule
+$\theta\ [\deg]$ & min composite $S$ & $\OL$ at minimum\\
+\midrule
+$4.0$ & $3.15$ & $0.6933$\\
+$5.0$ & $2.98$ & $0.6951$ (profile minimum)\\
+$6.1$ & $3.046$ & $0.6976$ (profiled anchor at benchmark angle)\\
+$8.0$ & $4.41$ & $0.7030$\\
+$12.2$ & $19.89$ & $0.7197$\\
+$18.3$ & $114.64$ & $0.7540$\\
+$25.0$ & $435.72$ & $0.8014$\\
+$30.0$ & $944.50$ & $0.8399$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig4_anchor_plane}
+\caption{Anchor dependence of the summed per-probe $\Dchi$. (a)~Profiles against $\OL$ at several angles, with circles marking profiled minima and the dashed line tracing the valley. (b)~Profile minimum against $\theta$. (c)~Zoom on the broad low-angle region, including the GR-side point and the profiled benchmark-angle anchor.}\label{fig:anchorplane}
+\end{figure}

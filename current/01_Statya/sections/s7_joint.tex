@@ -1,0 +1,57 @@
+\section{From per-probe responses to the H\&M joint comparison}\label{sec:joint}
+
+\subsection{Why a focused comparator is needed}
+The composite $S$ of Eq.~\eqref{eq:composite} and the H\&M joint $\Delta\chi^2$ answer different questions. The former uses three separately minimised \LCDM{} references; the latter combines all probes in one likelihood. To connect them without claiming an MCMC reproduction, we construct a focused profile-likelihood comparator with shared $h$ and $\omega_b$.
+
+The BAO scale is tied to the shared densities through
+\begin{equation}
+r_d=147.05\left(\frac{\omega_b}{0.02236}\right)^{-0.13}
+\left(\frac{\omega_m}{0.1432}\right)^{-0.23}\ \mathrm{Mpc},
+\end{equation}
+with the massive-neutrino contribution included consistently. SNe use the H\&M cut $z_{\mathrm{HD}}>0.023$, full STAT+SYS covariance and analytic profiling of $M$. CMB retains the adopted $\lambda=0$ map unless the DMS endpoint is explicitly changed.
+
+For orientation, a simpler \LCDM{} comparator uses one shared $\Om$ across BAO, SNe and CMB, while retaining independent probe nuisance parameters. It gives a grid minimum $\chi^2=1417.121$ at $\Om=0.31$, compared with $1413.200$ for the sum of separate minima. The bimetric benchmark and scanned per-$\theta$ minimum lie $0.81$ and about $0.94$ below this shared-density comparator. This auxiliary comparison has the same mixed conventions and is not an H\&M reconstruction.
+
+\subsection{Joint results}\label{sec:hmjoint}
+The focused joint \LCDM{} minimum has $\chi^2=1226.7161$. The adopted bimetric benchmark gives $1223.6559$, hence
+\begin{equation}
+\Delta\chi^2=-3.0602.
+\end{equation}
+Relative to the corresponding components of the same joint \LCDM{} minimum, the contributions are
+\begin{equation}
+\Delta\chi^2_{\mathrm{CMB}}=-2.6922,\qquad
+\Delta\chi^2_{\mathrm{BAO}}=-0.6938,\qquad
+\Delta\chi^2_{\mathrm{SNe}}=+0.3258.
+\end{equation}
+Thus the largest negative contribution comes from CMB, followed by BAO, while SNe penalise the benchmark. This joint decomposition must not be confused with the nearly zero standalone CMB penalty of Sec.~\ref{sec:cmb}: the references and shared nuisance parameters differ.
+
+A focused optimum over $(h,\omega_b,\OL,\theta)$ at $\mFP/H_0=25$ gives $\theta=6.82384\deg$, $\OL=0.702575$, $h=0.689892$ and $\Delta\chi^2=-3.6256$. Reprofiling at the other tested masses gives the values in Table~\ref{tab:hmjoint}. The most negative tested value occurs at the upper tested mass $\mFP/H_0=100$; these evaluations establish neither a mass optimum nor a plateau.
+
+\begin{table}[t]
+\centering\small
+\caption{Focused joint comparator against the same joint \LCDM{} minimum. All entries are profile-likelihood comparisons within the stated protocol, not a reproduction of the H\&M MCMC/MAP estimator.}\label{tab:hmjoint}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Point & $\theta$ [deg] & $\OL$ & $\mFP/H_0$ & $\Delta\chi^2$\\
+\midrule
+Adopted benchmark & $6.1$ & $0.699$ & $25$ & $-3.0602$\\
+Focused optimum & $6.82384$ & $0.702575$ & $25$ & $-3.6256$\\
+Reprofiled optimum & $7.09036$ & $0.703117$ & $15$ & $-3.3904$\\
+Reprofiled optimum & $6.56647$ & $0.702095$ & $45$ & $-3.7912$\\
+Best tested point (upper tested mass) & $6.30171$ & $0.701630$ & $100$ & $-3.9243$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The negative sign is qualitatively compatible with H\&M's preference, but weaker than the $-5.0$ obtained in their five-parameter BAO+CMB+Pantheon+ analysis. We do not attribute the difference to MCMC noise or any other cause without their chains and exact implementation. Nor do we assign H\&M a particular density-map endpoint: their public numerical description does not specify it sufficiently for that inference. The earlier warning about the $1/\cos\theta$ dependence of $R$ \citep{Hogas2021b} motivates our explicit protocol test, but does not identify their 2025 mapping. The comparator fixes $(\alpha,\beta)$, uses the stated $r_d$ approximation and excludes other SNe compilations and local calibrators.
+
+Most importantly, the sign is not independent of the CMB transfer. Replacing $\lambda=0$ by $\lambda=1$ changes the benchmark result to $+3.6517$ and the focused optimum to $+0.3101$ (Sec.~\ref{sec:dms}). The focused comparator therefore identifies a mechanism compatible with the H\&M sign and quantifies its protocol dependence; it does not reproduce the exact H\&M value or turn the composite score into a model-selection statistic.
+
+\subsection{Density-map sensitivity of the joint sign}\label{sec:dms}
+The DMS test varies only the density prescription in Eq.~\eqref{eq:Rlambda}, holding the background, data, nuisance treatment and optimiser fixed. For the focused joint comparator defined in Sec.~\ref{sec:hmjoint}, the benchmark changes from $\Delta\chi^2=-3.0602$ at $\lambda=0$ to $+3.6517$ at $\lambda=1$. The focused optimum changes from $-3.6256$ to $+0.3101$. Both sign-changing brackets are
+\begin{equation}
+0.6640625<\lambda_{\mathrm{crit}}<0.671875.
+\end{equation}
+The closest computed values are $-0.00171449$ and $+0.00163173$, respectively; no exact zero is claimed. At the benchmark, the endpoint change contributes $+6.2960$ from CMB and $+0.4159$ from BAO, with SNe essentially unchanged. The optimum also moves between angular branches before approaching the joint \LCDM{} reference.
+
+We adopt $\lambda=0$ as the physically motivated baseline because equality-scale physics and the sound horizon respond to the true density. The DMS result then quantifies sensitivity to that choice rather than establishing a new physical parameter, a phase transition or an observational exclusion. A first-principles replacement would require a perturbation-level bimetric CMB calculation; existing partial perturbation results do not validate the compressed transfer \citep{Johnson2015,Amendola2015,Caravano2021}.

@@ -1,0 +1,55 @@
+{
+  "article_modified": false,
+  "elapsed_seconds": 106.40908741950989,
+  "fingerprints": {
+    "environment_sha256": "f3acca25bff88e561d06817e287e94ae5cc3226d244ec9d0f3d524400e7b0f7d",
+    "inputs_sha256": "a42be88c10aa654812297d3cb459a5b6f6b36bea688e738c720e591d80c61261",
+    "protocol_sha256": "10749106e0aed74fef29a27a58019d119dda3e159a60e7134bd14f023ee3ce26",
+    "script_sha256": "1ef5b854503e83aa70db4466fbed973fc7a5cd0157f26877b68ebb26800f4d2d"
+  },
+  "h_upper": 0.94,
+  "rows": {
+    "current": {
+      "BAO_absolute": 474.2368517075092,
+      "CMB": 367.69477984291467,
+      "Om": 0.21555975441632394,
+      "Omega_L": 0.8378279674394584,
+      "SNe_absolute": 1516.3830220885575,
+      "h": 0.8801128635633109,
+      "h_upper": 0.94,
+      "joint_absolute": 2358.3146536389813,
+      "message": "Optimization terminated successfully.",
+      "new_boundary_contact": false,
+      "nfev": 200,
+      "nit": 95,
+      "previous_CMB": 367.7155635104306,
+      "previous_joint_absolute": 2358.335437306497,
+      "status": 0,
+      "success": true,
+      "wb": 0.020599228744230192
+    },
+    "reviewer": {
+      "BAO_absolute": 494.5264038527757,
+      "CMB": 343.5470205727515,
+      "Om": 0.21280161809962037,
+      "Omega_L": 0.8399,
+      "SNe_absolute": 1519.6310751065612,
+      "h": 0.8834830774496131,
+      "h_upper": 0.94,
+      "joint_absolute": 2357.7044995320884,
+      "message": "Optimization terminated successfully.",
+      "new_boundary_contact": false,
+      "nfev": 217,
+      "nit": 99,
+      "previous_CMB": 363.402291568517,
+      "previous_joint_absolute": 2377.5597705278537,
+      "status": 0,
+      "success": true,
+      "wb": 0.02065836112141027
+    }
+  },
+  "run_id": "THETA30_HBOUNDARY_CHECK_R1",
+  "scientific_pass": false,
+  "status": "COMPLETE",
+  "success": true
+}
