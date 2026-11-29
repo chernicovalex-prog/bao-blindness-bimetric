@@ -190,6 +190,7 @@ jobs:
           PY
       - name: Commit and push only the verified migration
         run: |
+          git restore --source=HEAD --staged --worktree .github/workflows
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Refresh current prerelease and organize versioned archive"
