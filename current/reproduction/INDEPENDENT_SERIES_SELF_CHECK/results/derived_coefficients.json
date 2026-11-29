@@ -1,0 +1,6 @@
+{
+  "A1": "Omega_tot",
+  "A2": "2*Omega_Lambda*Omega_tot",
+  "A3": "Omega_tot*(12*Omega_Lambda**2*T**2 + 12*Omega_Lambda**2 - 3*Omega_Lambda*Omega_tot*T**2 - 3*Omega_Lambda*Omega_tot - 3*Omega_tot**2*T**2 - 4*Omega_tot**2)/(3*(T**2 + 1))",
+  "A4": "2*Omega_tot*(12*Omega_Lambda**3*T**2 + 12*Omega_Lambda**3 - 9*Omega_Lambda**2*Omega_tot*T**2 - 9*Omega_Lambda**2*Omega_tot - 12*Omega_Lambda*Omega_tot**2*T**2 - 16*Omega_Lambda*Omega_tot**2 - 2*Omega_tot**3)/(3*(T**2 + 1))"
+}

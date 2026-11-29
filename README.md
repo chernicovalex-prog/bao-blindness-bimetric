@@ -1,35 +1,29 @@
-# Bimetric cosmology: per-probe analysis and research previews
+# The Högås–Mörtsell Anchor, Decomposed
 
-Public repository for Aleksandr Chernikov's bimetric-cosmology work.
+**Current public prerelease — November 2026.**  
+**Research preview; not peer reviewed.**
 
-## Current research preview
+## Read the current work
 
-The current work is **The H&M Anchor, Decomposed: A Per-Probe Analysis of the Bimetric Cosmological Benchmark**.
+**[H-M_Anchor_Decomposed_prerelease.pdf](H-M_Anchor_Decomposed_prerelease.pdf)** is the current reading copy of *The Högås–Mörtsell Anchor, Decomposed: A Per-Probe Analysis of the Bimetric Cosmological Benchmark* by Aleksandr Chernikov.
 
-See [`current/README.md`](current/README.md) and [`current/PRERELEASE_README.md`](current/PRERELEASE_README.md).
+The manuscript decomposes the bimetric benchmark across DESI DR2 BAO, Pantheon+ supernovae and a conditional compressed-CMB background diagnostic, and examines a scalar gradient-instability diagnostic. A good background fit is not presented as proof of viability or model preference.
 
-The manuscript decomposes the Högås–Mörtsell bimetric benchmark across DESI DR2 BAO, Pantheon+ supernovae and a conditional compressed-CMB diagnostic, and evaluates the scalar gradient-instability boundary. A good background fit is not treated as proof of viability or model preference.
-
-This is a research preview, not a peer-reviewed paper. The GR-calibrated compressed-CMB transfer remains conditional; full perturbation-level CMB validity and a full H&M-convention joint reconstruction are not established here.
+The compressed-CMB transfer is conditional on its stated GR-calibrated convention. A full perturbation-level bimetric CMB calculation and a full reconstruction of every H&M convention are outside this prerelease.
 
 ## Repository layout
 
-- `current/` — current sources, declared results, article inputs, data downloader and packaging workflow.
-- `archive/` — historical articles, code, figures and logs, retained without overwriting.
-- `bimetric/`, `probes/`, `tests/`, `verification/` — earlier executable and verification lines, retained for their documented legacy scope.
+- [`current/`](current/README.md) — current LaTeX sources, Python implementation, declared outputs and reproduction instructions.
+- [`archive/`](archive/README.md) — historical articles and code, separated by exact version and by article–code pairing.
+- [`CITATION.cff`](CITATION.cff) — citation metadata for the current public prerelease.
+- [`SHA256SUMS.txt`](SHA256SUMS.txt) — checksums for the principal public artifacts.
 
-## Version boundaries
+The current public entry point deliberately carries no internal revision number. PDF is the maintained reading format; no DOCX export is maintained.
 
-- Articles **v21.5/v21.6** belong to executable code **v10.6**.
-- Article **v28.0/v28.0.1** belongs to documentary code **v13.3**.
-- These pairs are not interchangeable and must not be mixed.
+## Scientific status
 
-The earlier executable v10.6 pipeline remains a legacy line. Archive v13.3 is documentary and is not claimed to reproduce every number of the current candidate without a separate check.
+This is a reproducible research preview, not a claim of final scientific acceptance. Numerical assertions and figure checks support the declared computational package; they do not replace scientific review.
 
-## Citation and archive
+## License and data
 
-The existing Zenodo concept DOI is [10.5281/zenodo.23292159](https://doi.org/10.5281/zenodo.23292159). When a new research-preview version is published, use the version-specific DOI displayed by Zenodo. Legacy executable v10.6 has the version-specific DOI `10.5281/zenodo.23292160`.
-
-## License
-
-MIT for code. External public data retain their original terms. No credentials, internal journals or blind-isolation material belong to the current release package.
+Code is released under the MIT License. DESI DR2 BAO and Pantheon+ inputs retain their original terms. Large Pantheon+ files are fetched from the official public release by a SHA-256-pinned downloader rather than duplicated in Git. No credentials, internal diaries or working journals are included in the current package.

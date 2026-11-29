@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "run_id": "EFFECTIVE_REFERENCE_R1",
+  "baseline_gate": "PASS",
+  "decomposition_identity": "PASS",
+  "checkpoint_fingerprints_and_output_sha": "PASS",
+  "resume_without_recompute": "PASS",
+  "radiation_convention_R1_consistency": "PASS",
+  "R3_window_residual_below_1.5e-6": "PASS",
+  "scientific_pass": false,
+  "result_sha256": "757a372d595fa396ca2de9b940d717f7614543c8e3298d3bf4fae2851bbfbc10",
+  "package_replication": "PASS: BAO/SNe unit JSON byte-identical to laboratory run; package resume pending=[]",
+  "package_script_sha256": "e9a5da5d2a15fc68ccdfa6c9d8b3fbc874a7d803df504dde5529fccc7064cccd"
+}

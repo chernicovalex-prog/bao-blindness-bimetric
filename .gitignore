@@ -1,5 +1,11 @@
 __pycache__/
 *.pyc
-data/Pantheon+SH0ES.dat
-data/Pantheon+SH0ES_STAT+SYS.cov
-sne_results_v5.txt
+*.tmp
+current/reproduction/CANDIDATE_A/data/Pantheon+SH0ES.dat
+current/reproduction/CANDIDATE_A/data/Pantheon+SH0ES_STAT+SYS.cov
+current/01_Statya/main.aux
+current/01_Statya/main.blg
+current/01_Statya/main.log
+current/01_Statya/main.out
+current/01_Statya/main.pdf
+release/

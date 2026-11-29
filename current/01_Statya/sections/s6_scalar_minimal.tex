@@ -1,0 +1,31 @@
+\section{A minimal scalar-viability check}\label{sec:scalar}
+
+The preceding sections compare expansion histories. We now test whether the adopted benchmark also passes an established sub-horizon scalar diagnostic, without developing the boundary's self-similar or algebraic structure here.
+
+For the finite-branch perturbation formalism of Könnig et al. and Akrami et al. \citep{Konnig2014,Akrami2015}, write $\Phi\sim e^{i\omega N}$ with $N=\ln a$ in the sub-horizon WKB limit $k/(aH)\gg1$, and define
+\begin{equation}
+X(z)=(aH/k)^2\omega^2.
+\end{equation}
+A negative $X$ is the gradient-instability condition in this diagnostic. The wavenumber cancels from the resulting expression, so $X$ and $z_*$ are $k$-independent; numerical choices of $k$ enter only growth estimates that are not used as evidence here. The evaluated expression is $X=1+T_1-T_2$, where
+\begin{align}
+T_1&=\frac{(B_1+4B_2y+3B_3y^2)y'}{3y(B_1+2B_2y+B_3y^2)},\\
+T_2&=\frac{(1+\alpha_A^2y^2)(B_1-B_3y^2)(y')^2}
+{3\alpha_A^2y^3\tilde\rho(1+w)},\qquad y'=\frac{dy}{d\ln a}.
+\end{align}
+In the $c=1$ mapping, $1+\alpha_A^2y^2=1+\tan^2\theta\,y^2$. After cancellation of the common mass factor, the enthalpy combination is exactly
+\begin{equation}
+\tilde\rho(1+w)=3\Om(1+z)^3+4\Orad(1+z)^4
+\end{equation}
+in the adopted $B$-parameter normalisation. The scalar path uses the fixed SNe/scalar $\Orad=9.08\times10^{-5}$. This follows the structure of Akrami et al., Eq.~38; Könnig's different frequency convention is not transplanted by sign, and the calculation differs from Kühnel's zero-mode analysis \citep{Kuhnel2013}.
+
+At the benchmark,
+\begin{equation}
+X(0)=0.999996,\qquad X(5)=0.839634,\qquad X(10)=-0.466223.
+\end{equation}
+The positive-to-negative crossing is $z_*=7.8771$, where $H(z_*)=14.5573\,H_0$. It differs from both $z_0=4.882$ and $z_V=11.72$, with $z_0<z_*<z_V$. Every point of the declared anchor set is likewise unstable in this diagnostic at $\mFP/H_0=25$: four fixed-anchor angles $\theta=4,6,6.1,8\deg$ at $\OL=0.699$, and four profile minima at $(12.2\deg,0.7197)$, $(18.3\deg,0.754)$, $(25\deg,0.8014)$ and $(30\deg,0.8398691)$. The corrected range is $z_*=7.86$--$9.10$. The same sign change occurs at $\mFP/H_0=1.5,2,3,6,10,15,20,25,40,60,100,200$. Table~\ref{tab:minimal-scalar} summarises the numerical entries.
+
+A formal extension to $z=1090$ gives $X(1090)=-1.163701$. Radiation then supplies about $24.6\%$ of the matter-plus-radiation density, and an effective-$w$ enthalpy does not derive the full eigenfrequency of a multicomponent radiation-era system. We therefore retain this value only as a formal extrapolation, not as a full perturbation-level prediction.
+
+The result uses the sign and zero crossing of $X$, not an amplification amplitude. It is consistent with the finite-branch no-go analysis of Könnig \citep{Konnig2015}.
+
+Within the adopted diagnostic, the tested background therefore has a documented gradient instability. This is not a proof of nonlinear or observational exclusion: no nonlinear evolution or propagation to CMB, lensing and growth observables is performed. Related spherical settings can remain nonlinearly stable \citep{Hogas2020stab}, while cosmological saturation remains undecided. The self-similar structure of the boundary is reserved for a separate companion manuscript in preparation.

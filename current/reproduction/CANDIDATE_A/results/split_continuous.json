@@ -1,0 +1,109 @@
+{
+  "command": "python3 split_continuous.py --merge",
+  "completed_utc": "2026-11-28T15:18:13.120014+00:00",
+  "references_chi2": {
+    "bao": 10.278600706625717,
+    "cmb": 3.8790482603591707e-16,
+    "sne": 1402.920964345336
+  },
+  "rows": [
+    {
+      "Omega_L": 0.7197071748751248,
+      "absolute_chi2": {
+        "BAO": 14.455215500833296,
+        "CMB": 7.189143898736252,
+        "SNe": 1411.4485875740647,
+        "joint": 1433.0929469736343
+      },
+      "command": "python3 split_continuous.py --theta 12.2",
+      "complete": true,
+      "completed_utc": "2026-11-28T15:12:56.684031+00:00",
+      "delta_chi2": {
+        "bao": 4.176614794207579,
+        "cmb": 7.189143898736252,
+        "sne": 8.527623228728771
+      },
+      "delta_joint": 19.893381921672603,
+      "references_chi2": {
+        "bao": 10.278600706625717,
+        "cmb": 3.8790482603591707e-16,
+        "sne": 1402.920964345336
+      },
+      "rounded_article_values": {
+        "BAO": 4.18,
+        "CMB": 7.19,
+        "Omega_L": 0.7197,
+        "SNe": 8.53,
+        "joint": 19.89,
+        "theta_deg": 12.2
+      },
+      "schema": "SPLIT_CONTINUOUS_V1",
+      "scientific_pass": false,
+      "source_sha256": {
+        "results/anchor_scan.json": "d9c8da81acef986ab834c8f20795184c67bfb0692147f854356f1bf5f2b7676a",
+        "src/anchor_scan.py": "9199786bac7f850b4f13ef35397d826fb5f6164c25eb8afde7a205283acf40da",
+        "src/core.py": "6636ea2520b5eaa5f9f6718cd7594c4bd77f918e9959a7e79c8a0876ad7735ae",
+        "src/probes/bao.py": "790ac9b4fe8b0efb61d715a4d6d4f03b9eab43a9f00c7191c92a273e3489075e",
+        "src/probes/cmb.py": "2e3610718c6de1e5c5a0c83b149ed75a68fa376aee560d200e3f63882afe81c0",
+        "src/probes/sne.py": "f5b32a12c5e9af4bc208ff3f9654574e6c22a7d72666c33b5bc2a20ae404af48",
+        "src/split_continuous.py": "208104a7b5fef818baab238db29499f8867a6509922a7dcb586599b15e6e8ae0"
+      },
+      "theta_deg": 12.2
+    },
+    {
+      "Omega_L": 0.8378279674394584,
+      "absolute_chi2": {
+        "BAO": 474.2368517075092,
+        "CMB": 367.7155635104306,
+        "SNe": 1516.3830220885575,
+        "joint": 2358.335437306497
+      },
+      "command": "python3 split_continuous.py --theta 30.0",
+      "complete": true,
+      "completed_utc": "2026-11-28T15:18:03.855688+00:00",
+      "delta_chi2": {
+        "bao": 463.9582510008835,
+        "cmb": 367.7155635104306,
+        "sne": 113.46205774322152
+      },
+      "delta_joint": 945.1358722545356,
+      "references_chi2": {
+        "bao": 10.278600706625717,
+        "cmb": 3.8790482603591707e-16,
+        "sne": 1402.920964345336
+      },
+      "rounded_article_values": {
+        "BAO": 463.96,
+        "CMB": 367.72,
+        "Omega_L": 0.8378,
+        "SNe": 113.46,
+        "joint": 945.14,
+        "theta_deg": 30.0
+      },
+      "schema": "SPLIT_CONTINUOUS_V1",
+      "scientific_pass": false,
+      "source_sha256": {
+        "results/anchor_scan.json": "d9c8da81acef986ab834c8f20795184c67bfb0692147f854356f1bf5f2b7676a",
+        "src/anchor_scan.py": "9199786bac7f850b4f13ef35397d826fb5f6164c25eb8afde7a205283acf40da",
+        "src/core.py": "6636ea2520b5eaa5f9f6718cd7594c4bd77f918e9959a7e79c8a0876ad7735ae",
+        "src/probes/bao.py": "790ac9b4fe8b0efb61d715a4d6d4f03b9eab43a9f00c7191c92a273e3489075e",
+        "src/probes/cmb.py": "2e3610718c6de1e5c5a0c83b149ed75a68fa376aee560d200e3f63882afe81c0",
+        "src/probes/sne.py": "f5b32a12c5e9af4bc208ff3f9654574e6c22a7d72666c33b5bc2a20ae404af48",
+        "src/split_continuous.py": "208104a7b5fef818baab238db29499f8867a6509922a7dcb586599b15e6e8ae0"
+      },
+      "theta_deg": 30.0
+    }
+  ],
+  "schema": "SPLIT_CONTINUOUS_V1",
+  "scientific_pass": false,
+  "source_sha256": {
+    "results/anchor_scan.json": "d9c8da81acef986ab834c8f20795184c67bfb0692147f854356f1bf5f2b7676a",
+    "src/anchor_scan.py": "9199786bac7f850b4f13ef35397d826fb5f6164c25eb8afde7a205283acf40da",
+    "src/core.py": "6636ea2520b5eaa5f9f6718cd7594c4bd77f918e9959a7e79c8a0876ad7735ae",
+    "src/probes/bao.py": "790ac9b4fe8b0efb61d715a4d6d4f03b9eab43a9f00c7191c92a273e3489075e",
+    "src/probes/cmb.py": "2e3610718c6de1e5c5a0c83b149ed75a68fa376aee560d200e3f63882afe81c0",
+    "src/probes/sne.py": "f5b32a12c5e9af4bc208ff3f9654574e6c22a7d72666c33b5bc2a20ae404af48",
+    "src/split_continuous.py": "208104a7b5fef818baab238db29499f8867a6509922a7dcb586599b15e6e8ae0"
+  },
+  "status": "COMPLETE_SPLIT_CONTINUOUS"
+}

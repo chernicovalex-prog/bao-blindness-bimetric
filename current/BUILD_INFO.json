@@ -1,0 +1,15 @@
+{
+  "public_label": "prerelease",
+  "title": "The Högås–Mörtsell Anchor, Decomposed: A Per-Probe Analysis of the Bimetric Cosmological Benchmark",
+  "author": "Aleksandr Chernikov",
+  "date": "2026-11-30",
+  "reading_copy": "../H-M_Anchor_Decomposed_prerelease.pdf",
+  "pdf_sha256": "b99fb25d398e6392f10316b232af3bd1929b645d27cd3325778624edf1a280e9",
+  "article_pages": 28,
+  "peer_reviewed": false,
+  "scientific_pass": false,
+  "docx_maintained": false,
+  "full_staged_reproduction": "run_all.sh",
+  "github_release_created_by_this_snapshot": false,
+  "zenodo_action_created_by_this_snapshot": false
+}

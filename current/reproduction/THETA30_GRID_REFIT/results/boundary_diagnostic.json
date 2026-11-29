@@ -1,0 +1,65 @@
+{
+  "Omega_L": 0.9,
+  "article_modified": false,
+  "boundary_problem_confirmed": true,
+  "elapsed_seconds": 16.14158320426941,
+  "fingerprints": {
+    "environment_sha256": "c4e83801ca0c4742aab2fef9f96a9c9a67feb4dcc6a1ece5ee247f333fa63027",
+    "protocol_sha256": "a59153a2e12e5f5a4c666dfe32f7474742e2332958306327f43183d1273dbb7c",
+    "script_sha256": "682074c7c37079ae23ea2722fd6f96f5abd50bce39564a549d63929e16ad8c92"
+  },
+  "fixed_h_profile": [
+    {
+      "chi2": 27837.525881030684,
+      "h": 0.9,
+      "nfev": 36,
+      "status": 0,
+      "success": true,
+      "wb": 0.015000000261835584
+    },
+    {
+      "chi2": 16548.462751815583,
+      "h": 0.92,
+      "nfev": 36,
+      "status": 0,
+      "success": true,
+      "wb": 0.015000000261835584
+    },
+    {
+      "chi2": 12467.160189932456,
+      "h": 0.93,
+      "nfev": 36,
+      "status": 0,
+      "success": true,
+      "wb": 0.015000000261835584
+    },
+    {
+      "chi2": 9330.40453360433,
+      "h": 0.94,
+      "nfev": 13,
+      "status": 0,
+      "success": true,
+      "wb": 0.015170985377842904
+    }
+  ],
+  "h110_authorized_if_boundary": true,
+  "h_bounds": [
+    0.55,
+    0.94
+  ],
+  "powell": {
+    "chi2": 9330.404533604713,
+    "h": 0.9399999999999988,
+    "message": "Optimization terminated successfully.",
+    "nfev": 386,
+    "nit": 3,
+    "status": 0,
+    "success": true,
+    "wb": 0.015170985232424543
+  },
+  "run_id": "THETA30_BOUNDARY_DIAGNOSTIC_R1",
+  "scientific_pass": false,
+  "status": "COMPLETE",
+  "success": true,
+  "theta": 30.0
+}

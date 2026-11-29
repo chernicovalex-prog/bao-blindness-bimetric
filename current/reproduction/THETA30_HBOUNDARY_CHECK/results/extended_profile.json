@@ -1,0 +1,99 @@
+{
+  "article_modified": false,
+  "best": {
+    "Omega_L": 0.8398691309800983,
+    "absolute_chi2": {
+      "BAO": 494.2189426369309,
+      "CMB": 343.9031702428632,
+      "SNe": 1519.5822453275323
+    },
+    "cmb_fit": {
+      "CMB": 343.9031702428632,
+      "Om": 0.21284270854491727,
+      "Omega_L": 0.8398691309800983,
+      "h": 0.8834324814511294,
+      "h_upper": 0.94,
+      "message": "Optimization terminated successfully.",
+      "new_boundary_contact": false,
+      "nfev": 185,
+      "nit": 85,
+      "status": 0,
+      "success": true,
+      "wb": 0.020657477078859288
+    },
+    "delta_chi2": {
+      "BAO": 483.9403419303052,
+      "CMB": 343.9031702428632,
+      "SNe": 116.66128098219633
+    },
+    "joint_absolute": 2357.7043582073265,
+    "joint_delta": 944.5047931553647,
+    "success": true
+  },
+  "bounded": {
+    "message": "Solution found.",
+    "nfev": 14,
+    "nit": 14,
+    "status": 0,
+    "success": true
+  },
+  "current_point_extended": {
+    "BAO_absolute": 474.2368517075092,
+    "CMB": 367.69477984291467,
+    "Om": 0.21555975441632394,
+    "Omega_L": 0.8378279674394584,
+    "SNe_absolute": 1516.3830220885575,
+    "h": 0.8801128635633109,
+    "h_upper": 0.94,
+    "joint_absolute": 2358.3146536389813,
+    "message": "Optimization terminated successfully.",
+    "new_boundary_contact": false,
+    "nfev": 200,
+    "nit": 95,
+    "previous_CMB": 367.7155635104306,
+    "previous_joint_absolute": 2358.335437306497,
+    "status": 0,
+    "success": true,
+    "wb": 0.020599228744230192
+  },
+  "elapsed_seconds": 266.96159625053406,
+  "fingerprints": {
+    "boundary_script_sha256": "1ef5b854503e83aa70db4466fbed973fc7a5cd0157f26877b68ebb26800f4d2d",
+    "environment_sha256": "f3acca25bff88e561d06817e287e94ae5cc3226d244ec9d0f3d524400e7b0f7d",
+    "inputs_sha256": "a42be88c10aa654812297d3cb459a5b6f6b36bea688e738c720e591d80c61261",
+    "protocol_sha256": "3eddba081f84f56b6dfd201f86d1ef764e33444f27595465d5bbc1b14c0f3d89",
+    "script_sha256": "2fd68fbde72c0bd60d3c0f43f6b66db6dc5bb80b58b782fec2436f961101a35d"
+  },
+  "previous_h_bounded_result": {
+    "Omega_L": 0.8378279458472028,
+    "joint_delta": 945.1358722499795
+  },
+  "references": {
+    "bao": 10.278600706625717,
+    "cmb": 3.8790482603591707e-16,
+    "sne": 1402.920964345336
+  },
+  "reviewer_point_extended": {
+    "BAO_absolute": 494.5264038527757,
+    "CMB": 343.5470205727515,
+    "Om": 0.21280161809962037,
+    "Omega_L": 0.8399,
+    "SNe_absolute": 1519.6310751065612,
+    "h": 0.8834830774496131,
+    "h_upper": 0.94,
+    "joint_absolute": 2357.7044995320884,
+    "message": "Optimization terminated successfully.",
+    "new_boundary_contact": false,
+    "nfev": 217,
+    "nit": 99,
+    "previous_CMB": 363.402291568517,
+    "previous_joint_absolute": 2377.5597705278537,
+    "status": 0,
+    "success": true,
+    "wb": 0.02065836112141027
+  },
+  "run_id": "THETA30_EXTENDED_PROFILE_R1",
+  "scientific_pass": false,
+  "status": "COMPLETE",
+  "success": true
+}

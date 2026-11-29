@@ -8,22 +8,24 @@
 \usepackage{booktabs,array,tabularx,multirow}
 \usepackage{graphicx}
 \usepackage{float}
-\usepackage[authoryear,round]{natbib}
+\usepackage[numbers,super,sort&compress]{natbib}
 \usepackage{enumitem}
 \usepackage{microtype}
 \usepackage{caption}
 \usepackage[table]{xcolor}
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{xurl}
 \usepackage[capitalise,noabbrev]{cleveref}
 
 \captionsetup{font=small,labelfont=bf,labelsep=period}
 \setlist{itemsep=2pt,topsep=3pt}
 \setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{2em}
 \renewcommand{\arraystretch}{1.12}
 \graphicspath{{figures/}}
 
 % ---------- notation ----------
-\newcommand{\Om}{\Omega_{\mathrm m}}
+\newcommand{\Om}{\Omega_{\mathrm{m}}}
 \newcommand{\OL}{\Omega_{\Lambda}}
 \newcommand{\Orad}{\Omega_{r}}
 \newcommand{\ODE}{\Omega_{\mathrm{DE}}}
@@ -46,28 +48,34 @@
 \crefname{equation}{Eq.}{Eqs.}
 \Crefname{equation}{Eq.}{Eqs.}
 
-\title{The H\&M Anchor, Decomposed:\\[2pt]
+\title{The Högås--Mörtsell Anchor, Decomposed:\\[2pt]
 A Per-Probe Analysis of the Bimetric Cosmological Benchmark}
 \author{Aleksandr Chernikov\\[2pt]\small Independent researcher}
 \date{\small November 2026}
 
 \begin{document}
 \maketitle
+\begin{center}
+Email: \texttt{chernicov\_alex@mail.ru}\\
+ORCID: \url{https://orcid.org/0009-0008-8950-9888}
+\end{center}
 
 \input{sections/abstract}
+\noindent\textbf{Keywords:} bimetric gravity; DESI DR2; Pantheon+; compressed CMB; gradient instability
 \input{sections/s1_intro}
 \input{sections/s2_theory}
 \input{sections/s3_bao}
 \input{sections/s4_sne}
 \input{sections/s5_cmb}
-\input{sections/s6_scalar}
+\input{sections/s6_anchor}
+\input{sections/s7_joint}
+\input{sections/s6_scalar_minimal}
 \input{sections/s7_discussion}
-\input{sections/s8_conclusions}
 
 \input{sections/back}
 
 \input{sections/appendices}
 
-\bibliographystyle{abbrvnat}
+\bibliographystyle{unsrtnat}
 \bibliography{refs}
 \end{document}

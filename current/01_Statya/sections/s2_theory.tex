@@ -1,59 +1,86 @@
-\section{Theoretical framework}\label{sec:theory}
+\section{Theoretical framework and statistical methods}\label{sec:theory}
 
-\subsection{Bimetric Friedmann equation}
-The bimetric Friedmann equation for the physical metric $g_{\mu\nu}$ takes the form
-\begin{equation}
-\begin{aligned}
+\subsection{Background and quartic branch}
+Let $y=a_f/a_g$ be the ratio of the two scale factors. For the physical metric $g_{\mu\nu}$,
+\begin{align}
 E^2(z)&=\Om(1+z)^3+\Orad(1+z)^4+\ODE(z),\\
-\ODE(z)&=\OL-\sin^2\!\theta\,\mFP^2\,(1-y)\Bigl[1+\alpha(1-y)+\tfrac{\beta}{3}(1-y)^2\Bigr],
-\end{aligned}
-\label{eq:friedmann}
+\ODE(z)&=\OL-\sin^2\!\theta\,\mFP^2(1-y)
+\left[1+\alpha(1-y)+\tfrac{\beta}{3}(1-y)^2\right].
+\end{align}
+Here $\mFP$ is expressed in units of $H_0$. The benchmark is $\theta=6.1\deg$, $\mFP/H_0=25$, $\alpha=0$, $\beta=3$ and $\OL=0.699$; the strict GR limit $\theta\to0$ recovers the standard Friedmann equation.
+
+The ratio $y$ satisfies $P(y)=0$, with
+\begin{equation}
+P(y)=c_4y^4+c_3y^3+c_2y^2+c_1y+c_0,
 \end{equation}
-where $\theta$ is the mixing angle, $\mFP$ is the Fierz--Pauli mass in units of $H_0$, $\alpha$ and $\beta$ are potential parameters, and $\OL$ is the effective cosmological constant, treated as a free model parameter throughout and profiled in \cref{sec:anchor}. At the benchmark ($\alpha=0$, $\beta=3$, $\mFP/H_0=25$, $\theta=6.1\deg$) we use $\OL=0.699$. In the strict GR limit $\theta\to0$, $\ODE\to\OL$ and the standard Friedmann equation is recovered.
+and coefficients given explicitly in Appendix~\ref{app:proofs} \citep[][Eq.~5.5]{Hogas2021}. We follow the continuous positive finite branch, selecting its smallest positive root. The infinite branch is excluded because of the Higuchi ghost \citep{Hogas2021,Konnig2015}. Closure $E^2(0)=1$ is satisfied to better than $10^{-12}$.
 
-\emph{Late-time effective form.} Expanding $\ODE(z)$ about the de~Sitter attractor $y\to1$ gives $E^2(z)\simeq\OL+\cos^2\!\theta\,\Om(1+z)^3+\Orad(1+z)^4$, the dark-degeneracy form noted by \citet{Hogas2021}. Over the BAO/SNe window $z\le2.33$ its maximum relative residual in $E^2$ is $3.4\times10^{-5}$. This work quantifies the controlled departure from that limit rather than claiming a new degeneracy.
+Only $c_1$ depends on $\Omega_{\mathrm{tot}}$, and it increases with $\Omega_{\mathrm{tot}}$. Consequently,
+\begin{equation}
+P_y(y,z)\ge P_y(y,0)\ge16.024436>0,\qquad y\ge0,\quad z\ge0,
+\end{equation}
+where the minimum is attained at $y=0.74885075$ and verified numerically. Together with $P(0)=-B_1<0$ and $P(1)=3\tan^2\theta\,\Omega_{\mathrm{tot}}>0$, this proves a unique root in $(0,1)$ at every $z\ge0$. Moreover,
+\begin{equation}
+\frac{dy}{d\ln a}=\frac{3\tan^2\theta\,y\,[3\Om(1+z)^3+4\Orad(1+z)^4]}{P_y}>0,
+\end{equation}
+so the selected root is continuous and monotonic throughout the domain used here. Appendix~\ref{app:proofs} gives the numerical certificates for all radiation conventions.
 
-\subsection[Quartic equation for y(z)]{Quartic equation for $y(z)$}
-The scale-factor ratio $y(z)=a_f/a_g$ satisfies a quartic equation \citep[][Eq.~5.5, equivalent to the appendix of \citealp{Hogas2025}]{Hogas2021}, solved numerically by Brent's method on the branch containing the physical solution. For the benchmark we follow the continuous positive finite branch with $y(0)\simeq1$, $y\to1$ on the future de~Sitter attractor ($z\to-1$) and $y\to0$ as $z\to\infty$, consistently with \citet[][Sec.~5.2]{Hogas2021}; in the solver it is selected as the smallest positive real root of the quartic. These limits are distinct from the strict GR limit $\theta\to0$. The infinite branch is excluded because of the Higuchi ghost. The solution is checked against the closure condition $E^2(0)=1$ with a residual below $10^{-12}$. The solver raises an exception when no root exists on the branch; there is no silent fallback.
+\subsection{Chi-squared definitions}\label{sec:chi2}
+For each probe, $\chi^2=(\mathbf d-\mathbf m)^{\!\top}C^{-1}(\mathbf d-\mathbf m)$ is minimised over its declared nuisance parameters: $f=c/(H_0r_d)$ for BAO, $M$ analytically for SNe, and $(h,\omega_b)$ for CMB. The \LCDM{} SNe reference additionally profiles $\Om$. Unless the anchor is explicitly varied, the bimetric $\Om$ is fixed by quartic closure and the other benchmark parameters are held fixed. These are profile-likelihood diagnostics within Sec.~\ref{sec:scope}.
 
-\subsection[Self-consistent Omega m]{Self-consistent $\Om$}\label{sec:Om}
-For fixed interaction parameters and a specified radiation convention, the quartic closure $E^2(0)=1$ determines $\Om$ once $\OL$ and $\theta$ are specified. At the benchmark $\Om=0.30439$ with the BAO photons-only radiation convention and $0.30435$ with the SNe/scalar $N_{\rm eff}$ convention. The CMB closure gives $0.30303$ at the fitted $h$ (the CMB convention excludes the massive neutrinos from $\Om$, adds $\omega_\nu/h^2$ as a separate term, and uses $\Orad(h)=\omega_r/h^2$ rather than a fixed fraction).
-Because $\OL$ is an input, the $z=0$ prediction is rigid by construction; the non-trivial content of the model is the shape of $E^2(z)$ away from $z=0$ and the rigidity of the prediction under $(\alpha,\beta)$ (\cref{tab:A1b}). The fractional bimetric correction to $E^2(z)$ is negative at all $z>0$, reaching a maximum magnitude of $1.11\%$ near $z=5$ (\cref{fig:background}, \cref{tab:A2}).
+\subsection{Two-stage effective expansion and decomposition}
+Define $\Omega_{\mathrm{tot}}=\Om(1+z)^3+\Orad(1+z)^4$ and $m=\mFP/H_0$. At fixed $\theta,\Omega_{\mathrm{tot}},\OL$, the benchmark quartic gives
+\begin{equation}
+\delta=1-y=\frac{\Omega_{\mathrm{tot}}}{m^2}
++\frac{2\OL\,\Omega_{\mathrm{tot}}}{m^4}+O(m^{-6}).
+\end{equation}
+Substitution into $E^2=\Omega_{\mathrm{tot}}+\OL-\sin^2\!\theta\,m^2(\delta+\delta^3)$ yields
+\begin{align}
+E^2_{\mathrm{R}1}&=\OL+\cos^2\!\theta\,\Omega_{\mathrm{tot}},
+& E^2&=E^2_{\mathrm{R}1}+O(m^{-2}),\\
+E^2_{\mathrm{R}3}&=E^2_{\mathrm{R}1}
+-\sin^2\!\theta\,\frac{2\OL}{m^2}\Omega_{\mathrm{tot}},
+& E^2&=E^2_{\mathrm{R}3}+O(m^{-4}).
+\end{align}
+R1 absorbs the leading density rescaling; R3 adds the first mass correction. Their maximum relative residuals over $z\le2.33$ are $2.27914\times10^{-5}$ and $1.41260\times10^{-6}$, respectively. These are late-window approximations, not global high-redshift laws: the exact-to-R1 ratio for $\delta$ is $0.9863$ at $z=5$ and $0.5189$ at $z=12$.
 
-\subsection{B-parameters}
-The B-parameter formalism \citep[][Eq.~3.4]{Hogas2021} re-expresses the interaction parameters. At the benchmark $B_0=-40.248$, $B_1=28.230$, $B_2=-21.173$, $B_3=21.173$, $B_4=-28.206$ ($B_1^2=796.94$; \cref{tab:A1}). The forward--inverse (round-trip) recovery of $(\mFP^2,\OL,\alpha,\beta)$ agrees to better than $10^{-10}$, confirming the internal consistency of the pipeline.
+The paired per-probe decomposition is
+\begin{equation}
+\Dchi=\bigl[\chi^2({\mathrm{R}1})-\chi^2_{\Lambda{\mathrm{CDM,best}}}\bigr]
++\bigl[\chi^2_{\mathrm{exact}}-\chi^2({\mathrm{R}1})\bigr]
+\equiv D_{\mathrm{density}}+D_{\mathrm{shape}}.
+\label{eq:decomposition}
+\end{equation}
+Reference densities are fixed within each paired evaluation. Equation~\eqref{eq:decomposition} is an exact algebraic split, not a new fitted model. Closure-normalised R2 and higher-redshift residuals are reported in Appendix~\ref{app:tables}.
 
-\subsection{Effective equation of state}
-The effective dark-energy equation of state, defined through $w_{\rm DE}=-1+\frac{1+z}{3\ODE}\frac{\dd\ODE}{\dd z}$, is phantom, $w_{\rm DE}(z)<-1$, on the positive-$\ODE$ branch up to the zero crossing, with $w_{\rm DE}(0)=-1.005$ (\cref{tab:A3}). $\ODE(z)$ crosses zero at $z_0=4.882$ and tends to the negative asymptote $\OL-\sin^2\!\theta\,\mFP^2(1+\alpha+\beta/3)=-13.42$ at the benchmark. $w_{\rm DE}$ diverges at the zero crossing; beyond it $\ODE<0$, so the conventional dark-energy interpretation is no longer appropriate, although the ratio remains defined wherever $\ODE\neq0$. Within this definition the phantom behaviour on the positive-density branch is a robust feature of the benchmark expansion history, arising from the $y$-dependence of $\ODE$ (\cref{fig:background}).
+\subsection{Closure, conventions and internal consistency}
+At fixed interaction parameters, quartic closure determines $\Om$ from $\theta$ and $\OL$. The benchmark gives $\Om=0.30439$ for BAO photons-only radiation and $0.30435$ for the SNe/scalar convention. The CMB path excludes massive neutrinos from $\Om$, adds $\omega_\nu/h^2$ separately and uses $\Orad(h)=\omega_r/h^2$ above the neutrino join and $\omega_\gamma/h^2$ below it, where
+\begin{equation}
+\omega_\gamma=2.469\times10^{-5},\qquad
+\omega_r=\omega_\gamma\left[1+\frac78N_{\mathrm{eff}}\left(\frac4{11}\right)^{4/3}\right]
+\simeq4.1769774\times10^{-5}.
+\end{equation}
+Table~\ref{tab:conv} records the full-precision constants and conventions. Changing the BAO radiation convention shifts the benchmark $\Dchi$ by $0.014$; the SNe shift is below $0.01$.
+
+The $B$-parameter formalism \citep[][Eq.~3.4]{Hogas2021} provides an independent internal control (Table~\ref{tab:A1}). At the benchmark $(B_0,\ldots,B_4)=(-40.248,28.230,-21.173,21.173,-28.206)$, and the forward--inverse recovery of $(\mFP^2,\OL,\alpha,\beta)$ agrees to better than $10^{-10}$.
+
+\subsection{Effective dark energy and early-time background}
+The effective equation of state is
+\begin{equation}
+w_{\mathrm{DE}}=-1+\frac{1+z}{3\ODE}\frac{\dd\ODE}{\dd z}.
+\end{equation}
+It is phantom on the positive-$\ODE$ branch, with $w_{\mathrm{DE}}(0)=-1.005$. The density crosses zero at $z_0=4.882$ and tends to $-13.42$ at high redshift, producing a pole in $w_{\mathrm{DE}}$. Beyond the crossing, the conventional dark-energy interpretation ceases to apply. The small R3 residual in $E^2$ is not a residual in $w_{\mathrm{DE}}$.
+
+The finite branch also has an exact early-background limit. For the benchmark, with $K=\sin^2\theta\,\mFP^2$,
+\begin{equation}
+E^2\longrightarrow E^2_{\mathrm{early}}
+=\Omega_{\mathrm{tot}}+\OL-2K,
+\qquad y\longrightarrow0.
+\end{equation}
+Appendix~\ref{app:proofs} proves this limit and the vanishing relative modification. This background statement does not prove nonlinear Vainshtein screening. We use $H(z_V)=\mFP$ only as an order-of-magnitude marker, motivated by the cosmological screening discussion of Lüben et al. \citep{Luben2020}. Figure~\ref{fig:background} and Tables~\ref{tab:A2}--\ref{tab:A3} collect these background properties.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\textwidth]{fig1_background}
-\caption{Benchmark expansion history ($\theta=6.1\deg$, $\mFP/H_0=25$, $\alpha=0$, $\beta=3$, $\OL=0.699$). (a)~Scale-factor ratio $y(z)$. (b)~Effective dark-energy density $\ODE(z)$: it crosses zero at $z_0=4.882$ and tends to $-13.42$. (c)~Fractional difference $\delta E^2$ of $E^2_{\rm bim}$ from \LCDM{} with the same $\Om$ and $\Orad$; the maximum magnitude is $1.11\%$ near $z=5$. (d)~Effective equation of state, phantom ($w_{\rm DE}<-1$, shaded) with a pole at $z_0$. Vertical dashed/dotted lines mark the Vainshtein boundary $z_V$ ($H(z_V)=\mFP$) and $z_0$ (both defined in \cref{sec:Xz}). Generated by \code{src/make\_figures.py}.}\label{fig:background}
+\caption{Benchmark expansion history. (a)~Scale-factor ratio $y(z)$. (b)~Effective dark-energy density $\ODE(z)$, including its zero crossing and negative asymptote. (c)~Fractional difference from \LCDM{} with the same true $\Om$ and $\Orad$; the maximum magnitude is $1.11\%$ near $z=5$, predominantly reflecting the leading density rescaling. (d)~Effective equation of state, with the pole at the density crossing. Vertical lines mark $z_0$ and the order-of-magnitude marker $z_V$, not a nonlinear screening boundary.}\label{fig:background}
 \end{figure}
-
-\subsection{Chi-squared calculation and benchmark conventions}\label{sec:chi2}
-For each probe, $\chi^2=(\mathbf d-\mathbf m)^{\!\top}C^{-1}(\mathbf d-\mathbf m)$, minimised over the relevant free parameters. The resulting per-probe quantities are profile-likelihood diagnostics: they are not integrated marginal posteriors and do not by themselves define evidence or a Bayes factor.
-For BAO the scale $f=c/(H_0r_d)$ is profiled; for SNe the absolute magnitude $M$ is profiled analytically (and $\Om$ for \LCDM{}; the bimetric $\Om$ is fixed by the quartic closure); for the CMB, $h$ and $\omega_b$ are fitted against a free three-parameter flat-\LCDM{} reference. The bimetric potential parameters are held at the benchmark of \cref{sec:intro} ($\theta=6.1\deg$, $\mFP/H_0=25$, $\alpha=0$, $\beta=3$) with $\OL=0.699$ unless stated otherwise.
-The radiation density follows the fiducial treatment of each dataset ($\Orad=5.38\times10^{-5}$, photons only, for BAO; $9.08\times10^{-5}$ with $N_{\rm eff}=3.046$ for SNe; for the CMB $\Orad(h)=\omega_r/h^2$ with $\omega_r=4.17\times10^{-5}$, photons only below the neutrino join). The effect of this choice on the BAO $\Dchi$ is $0.014$ at the benchmark ($0.1935$ with $N_{\rm eff}=3.046$ against $0.1792$ photons only) and below $0.01$ for SNe; every BAO number below uses the photons-only fiducial. The conventions are collected in \cref{tab:conv}.
-
-\begin{table}[t]
-\centering\small
-\caption{Benchmark conventions used throughout.}\label{tab:conv}
-\begin{tabularx}{\textwidth}{@{}l l l X@{}}
-\toprule
-Quantity & Value & Applies to & Note\\
-\midrule
-$\Orad$ & $5.38\times10^{-5}$ & BAO & photons only (DESI DR2)\\
-$\Orad$ & $9.08\times10^{-5}$ & SNe, scalar & fixed fraction; $=\omega_r/h^2$ at $h=0.678$, $\omega_r=4.17\times10^{-5}$\\
-$\Orad$ & $\omega_r/h^2$ & CMB & $h$-dependent; photons only below the neutrino join, $+N_{\rm eff}$ above\\
-$\Om$ (closure) & $0.30439$ & BAO & self-consistent $z=0$ (photons only)\\
-$\Om$ (closure) & $0.30435$ & SNe, scalar & self-consistent $z=0$ ($N_{\rm eff}=3.046$)\\
-$\Om$ (closure) & $0.30303$ & CMB & neutrinos \emph{excluded} from the closure and added as $\omega_\nu/h^2$; at the fitted $h$ (\cref{tab:A5})\\
-$\Om$ (CMB ref.) & $0.3029$ & \cref{tab:A1b} & at reference $h=0.678$\\
-$\Omega(0)$ & $0.3044455$ & \cref{app:pseudo} & $\Om+\Orad$ (full-precision BAO closure $0.30439172$)\\
-$z_{\rm rec}$ & Hu--Sugiyama & CMB & fitted $(\omega_b,\omega_m)$\\
-$\OL$ & $0.699$ & all & anchor (profiled in \cref{sec:anchor})\\
-\bottomrule
-\end{tabularx}
-\end{table}

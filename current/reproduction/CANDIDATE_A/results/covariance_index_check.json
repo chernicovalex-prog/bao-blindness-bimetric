@@ -1,0 +1,52 @@
+{
+  "all_checks_true": true,
+  "checks": {
+    "diagonal_matches_original": true,
+    "indices_in_bounds": true,
+    "indices_strictly_increasing": true,
+    "indices_unique": true,
+    "n_selected_1590": true,
+    "n_total_1701": true,
+    "same_as_direct_indexing": true,
+    "selected_shape": true,
+    "selected_symmetric": true
+  },
+  "command": "python3 covariance_index_check.py",
+  "completed_utc": "2026-11-28T14:56:38.256704+00:00",
+  "first_ten_indices": [
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120
+  ],
+  "last_ten_indices": [
+    1691,
+    1692,
+    1693,
+    1694,
+    1695,
+    1696,
+    1697,
+    1698,
+    1699,
+    1700
+  ],
+  "n_selected": 1590,
+  "n_total": 1701,
+  "schema": "COVARIANCE_INDEX_CHECK_V1",
+  "scientific_pass": false,
+  "selected_covariance_sha256": "64339b81cfd28998ca04f589394c9209b44c93dd63112704eb21bdeb6f300ee4",
+  "source_sha256": {
+    "data/Pantheon+SH0ES.dat": "fae093350078bab9a23a25c8919367e46f4cad8d447e2d449f6dee66e1663cb4",
+    "data/Pantheon+SH0ES_STAT+SYS.cov": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+    "src/covariance_index_check.py": "94fa8fbb86a5320eb49fc0fc8190551ce3579a697f1f7844025e84948292766b",
+    "src/probes/sne.py": "f5b32a12c5e9af4bc208ff3f9654574e6c22a7d72666c33b5bc2a20ae404af48"
+  },
+  "status": "COMPLETE_COVARIANCE_INDEX_CHECK"
+}

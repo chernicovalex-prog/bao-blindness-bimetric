@@ -1,30 +1,45 @@
-# The H&M Anchor, Decomposed — current research preview
+# Current public prerelease
 
-This directory contains the current laboratory candidate of the per-probe bimetric analysis by Aleksandr Chernikov.
+This directory contains the current source and reproduction snapshot for *The Högås–Mörtsell Anchor, Decomposed: A Per-Probe Analysis of the Bimetric Cosmological Benchmark*.
 
-**Status:** research preview, not peer reviewed. No final scientific acceptance or full CMB validation is claimed.
+**Status:** public research preview, not peer reviewed. No final scientific acceptance is claimed.
 
 ## Entry points
 
-- `PRERELEASE_README.md` — package contents and verification summary.
-- `src/` — current Python implementation.
-- `results/` — declared current results used by the assertions and figures.
-- `data/` — small public DESI inputs and `download_data.sh`, which retrieves the official Pantheon+ table and pins the reviewed covariance by SHA-256.
-- `01_Statya/` — article source; figures are regenerated from declared results by CI.
-- `package_release.py` — builds the PDF, arXiv source, source/data package, checksums and full research-preview ZIP.
+- [`../H-M_Anchor_Decomposed_prerelease.pdf`](../H-M_Anchor_Decomposed_prerelease.pdf) — current 28-page reading copy.
+- `01_Statya/` — standalone LaTeX source, bibliography, `main.bbl` and vector figures.
+- `reproduction/CANDIDATE_A/` — main staged Python pipeline, public input data and declared outputs.
+- `reproduction/` — independent background, root, anchor, continuous-lambda and scalar-update modules used by the staged route.
+- `reproduction/CANDIDATE_A/DATA_PROVENANCE.md` — data provenance and redistribution boundaries.
+- `MANIFEST.sha256` — SHA-256 manifest of this current snapshot.
 
-## Reproduction
+## Build the article
 
-Start with `README.md` and `requirements.txt`. The documented route is staged and checkpointed. Every stage has its own RC, logs and evidence; no uninterrupted monolithic production run is claimed.
+With Tectonic installed:
 
-The CI workflow verifies the CMB gates, independent background, current assertions and figures, then builds the article and packages. A GitHub pre-release is created only by an explicit manual workflow dispatch with `release=true`.
+```bash
+cd current/01_Statya
+tectonic --keep-intermediates --keep-logs main.tex
+```
 
-## Scientific boundary
+The supplied `main.bbl` makes the source package self-contained for bibliography processing.
 
-The work separates background fit, viability and model preference. Compressed CMB remains a conditional GR-calibrated diagnostic, not a full perturbation-level bimetric CMB test. The H&M joint MAP values and the descriptive per-probe sum are different estimators and are not interchangeable.
+## Reproduce the numerical pipeline
 
-Earlier versions are preserved under `archive/`. In particular, articles v21.5/v21.6 belong to code v10.6, while article v28.0/v28.0.1 belongs to documentary code v13.3. These version pairs must not be mixed.
+From the repository root:
 
-## License and data
+```bash
+bash current/run_all.sh
+```
 
-MIT for code. DESI DR2 BAO, Pantheon+ and Bansal–Huterer compressed-CMB inputs are public; see `DATA_PROVENANCE.md`. No secrets, credentials, internal journals or blind-isolation material are included.
+The wrapper downloads the official public Pantheon+ table and covariance, verifies the reviewed covariance SHA-256, installs the Python requirements and invokes the staged pipeline. The DESI DR2 BAO mean vector and covariance are included as small public text inputs.
+
+The full route is staged and checkpointed; it is not claimed to be a short or monolithic run. Individual stages may take substantial time. Timeout or an incomplete run is neither PASS nor scientific FAIL. The supplied declared outputs allow inspection without rerunning the pipeline.
+
+Required final markers for a full local reproduction are `ALL CHECKS PASSED` and 119/119 figure assertions. These are computational checks, not a substitute for scientific review.
+
+## Scope and exclusions
+
+The package distinguishes the composite per-probe statistic from the focused joint comparator and treats compressed CMB as a conditional background-level diagnostic. It does not include MCMC, a new Boltzmann code, DOCX export, internal working journals, execution debris or blind-isolation material.
+
+Earlier public versions are under [`../archive/`](../archive/README.md). In particular, `r28-review` is a previous snapshot of this article line and is distinct from the older `v28.0` *BAO Blindness* manuscript.

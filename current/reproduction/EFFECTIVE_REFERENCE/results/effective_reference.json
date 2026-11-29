@@ -1,0 +1,206 @@
+{
+  "article_edited": false,
+  "baseline_gates": {
+    "bao": 0.1792316,
+    "sne_diag": 7.3152047,
+    "sne_full": 2.9357483
+  },
+  "elapsed_seconds": 0.35073161125183105,
+  "fingerprints": {
+    "environment_sha256": "00dafac55308ba4dc9b15ae26b9d80bc2bd65a66fb8102e978a2afd226340d5e",
+    "inputs_sha256": "b7221eacb0103da23d69e0cb270e0fb56e72ecfe20d325dd0f3ecb51dc57c7f6",
+    "protocol_sha256": "37e0e50dc901a11e495f4acb3e9f2efebae6923478dd12a026aee0939355ba9b",
+    "script_sha256": "e9a5da5d2a15fc68ccdfa6c9d8b3fbc874a7d803df504dde5529fccc7064cccd"
+  },
+  "results": {
+    "bao": {
+      "Om_bim": 0.30439171968447415,
+      "Om_lcdm": 0.29727162003506535,
+      "audit_fixed_true_density": {
+        "bim_minus_fixed": -0.4857375336043148,
+        "chi2": 10.94356983755351,
+        "f": 29.685363104118444,
+        "message": "Solution found.",
+        "success": true
+      },
+      "baseline_gate_pass": true,
+      "chi2_bim": 10.457832303949194,
+      "chi2_lcdm": 10.278600706625717,
+      "delta_chi2": 0.1792315973234775,
+      "references": {
+        "R1": {
+          "chi2": 10.458290560044095,
+          "density_shift": 0.1796898534183775,
+          "f": 29.60729762581429,
+          "message": "Solution found.",
+          "shape_residual": -0.0004582560949000225,
+          "success": true
+        },
+        "R2": {
+          "chi2": 10.458515916347547,
+          "density_shift": 0.1799152097218304,
+          "f": 29.607236435958857,
+          "message": "Solution found.",
+          "shape_residual": -0.0006836123983529063,
+          "success": true
+        }
+      },
+      "residuals": {
+        "R1": {
+          "max_at_z": 2.07,
+          "max_relative_z_le_2_33": -2.2791380054972803e-05,
+          "relative_at_z12": 0.0036444802401967833,
+          "relative_at_z4_25": -4.909061266850729e-07,
+          "relative_at_z5": 3.4365352528839745e-05,
+          "sign_change_roots": [
+            4.26597050510361
+          ]
+        },
+        "R3": {
+          "max_at_z": 2.33,
+          "max_relative_z_le_2_33": 1.4117854998997864e-06,
+          "relative_at_z12": 0.003670093519442411,
+          "relative_at_z5": 5.964190641908758e-05
+        },
+        "delta_approximation": [
+          {
+            "approximation": 0.0004882048480993874,
+            "exact": 0.00048820442580743695,
+            "ratio_exact_over_approx": 0.9999991350107397,
+            "z": 0.0
+          },
+          {
+            "approximation": 0.01803489300995702,
+            "exact": 0.018026580771907663,
+            "ratio_exact_over_approx": 0.9995391024474185,
+            "z": 2.33
+          },
+          {
+            "approximation": 0.0706978240289859,
+            "exact": 0.07019686567068584,
+            "ratio_exact_over_approx": 0.9929140908481897,
+            "z": 4.25
+          },
+          {
+            "approximation": 0.10554542200289034,
+            "exact": 0.10386846187539012,
+            "ratio_exact_over_approx": 0.9841114839878673,
+            "z": 5.0
+          },
+          {
+            "approximation": 1.0748605519975718,
+            "exact": 0.5570325026021744,
+            "ratio_exact_over_approx": 0.5182369950845799,
+            "z": 12.0
+          }
+        ]
+      }
+    },
+    "sne": {
+      "N": 1590,
+      "Om_bim": 0.30435471968447586,
+      "residuals": {
+        "R1": {
+          "max_at_z": 2.07,
+          "max_relative_z_le_2_33": -2.2791379798791276e-05,
+          "relative_at_z12": 0.0036492940857157995,
+          "relative_at_z4_25": -4.6338638868052157e-07,
+          "relative_at_z5": 3.44458793801286e-05,
+          "sign_change_roots": [
+            4.265061925585135
+          ]
+        },
+        "R3": {
+          "max_at_z": 2.33,
+          "max_relative_z_le_2_33": 1.4126007730064696e-06,
+          "relative_at_z12": 0.003674907527030769,
+          "relative_at_z5": 5.97225982986737e-05
+        },
+        "delta_approximation": [
+          {
+            "approximation": 0.0004882048480993901,
+            "exact": 0.00048820442580743695,
+            "ratio_exact_over_approx": 0.9999991350107341,
+            "z": 0.0
+          },
+          {
+            "approximation": 0.01803999785832158,
+            "exact": 0.01803167862837296,
+            "ratio_exact_over_approx": 0.9995388452917814,
+            "z": 2.33
+          },
+          {
+            "approximation": 0.07073431295366302,
+            "exact": 0.07023257362607238,
+            "ratio_exact_over_approx": 0.992906705294228,
+            "z": 4.25
+          },
+          {
+            "approximation": 0.1056095013355422,
+            "exact": 0.1039294785337953,
+            "ratio_exact_over_approx": 0.9840921244726918,
+            "z": 5.0
+          },
+          {
+            "approximation": 1.076424799706854,
+            "exact": 0.5573481029272944,
+            "ratio_exact_over_approx": 0.5177770923515315,
+            "z": 12.0
+          }
+        ]
+      },
+      "schemes": {
+        "diag": {
+          "Om_lcdm": 0.35024147538201883,
+          "audit_fixed_true_density": {
+            "bim_minus_fixed": 1.0144451521337032,
+            "chi2": 703.5984957572073
+          },
+          "baseline_gate_pass": true,
+          "chi2_bim": 704.612940909341,
+          "chi2_min": 697.2977362461388,
+          "delta_chi2": 7.315204663202167,
+          "references": {
+            "R1": {
+              "chi2": 704.6112944241613,
+              "density_shift": 7.313558178022504,
+              "shape_residual": 0.0016464851796627045
+            },
+            "R2": {
+              "chi2": 704.610584307462,
+              "density_shift": 7.312848061323166,
+              "shape_residual": 0.0023566018790006638
+            }
+          }
+        },
+        "full": {
+          "Om_lcdm": 0.3314212084449527,
+          "audit_fixed_true_density": {
+            "bim_minus_fixed": 0.6369521245360374,
+            "chi2": 1405.219760492444
+          },
+          "baseline_gate_pass": true,
+          "chi2_bim": 1405.85671261698,
+          "chi2_min": 1402.920964345336,
+          "delta_chi2": 2.9357482716441154,
+          "references": {
+            "R1": {
+              "chi2": 1405.8556551150978,
+              "density_shift": 2.9346907697618008,
+              "shape_residual": 0.001057501882314682
+            },
+            "R2": {
+              "chi2": 1405.85519907251,
+              "density_shift": 2.9342347271740437,
+              "shape_residual": 0.0015135444700717926
+            }
+          }
+        }
+      }
+    }
+  },
+  "run_id": "EFFECTIVE_REFERENCE_R1",
+  "scientific_pass": false,
+  "status": "COMPLETE",
+  "success": true
+}

@@ -1,0 +1,30 @@
+{
+  "run_id": "SCALAR_THETA30_UPDATE_R1",
+  "status": "COMPLETE",
+  "success": true,
+  "new_row": {
+    "theta_deg": 30.0,
+    "Omega_L": 0.8398691309800983,
+    "family": "continuous_profile_minimum",
+    "mFP_H0": 25.0,
+    "zstar": 9.09514305119407,
+    "Hzstar": 13.01302289525752,
+    "I1": 1.1097877082224716,
+    "I1_err": 9.803269307440132e-13,
+    "log10Gamma_k0.05_h0.7": 103.20883810067852
+  },
+  "zstar_range": [
+    7.855983991983067,
+    9.09514305119407
+  ],
+  "non30_rows_exact": true,
+  "output_sha256": "b3c3f0eb1187fc89de5b6032cef7b173e52f7ef3dc6eb79a870bf9f251197285",
+  "fingerprints": {
+    "protocol_sha256": "9cf10f245e1e19216766e2fe169404aa03fc0ba5348833f1bd39b2e903b9bb73",
+    "script_sha256": "d0fa53a6213b2aa44ad789fc89466f3cb762ba0eb8fdd91740d87536b4c3aa1e",
+    "base_sha256": "f2753fc09cdd64a35dcd4868ccdfa667e889cfcef726deeee77b68df4da59767",
+    "anchor_sha256": "dc45e88b5515b322ffca115babe0f454495e88e64e9c3baca44144817c1a3be5"
+  },
+  "elapsed_seconds": 0.39531731605529785,
+  "scientific_pass": false
+}

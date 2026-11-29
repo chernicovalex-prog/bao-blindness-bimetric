@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "run_id": "INDEPENDENT_SERIES_SELF_CHECK_R1",
+  "direct_symbolic_derivation": "PASS",
+  "coefficient_comparison_after_derivation": "PASS",
+  "r1_r3_numeric_both_conventions": "PASS",
+  "early_E2_limit": "PASS (symbolically equivalent after normalization)",
+  "early_y_balance": "PASS (symbolically equivalent after normalization)",
+  "m_scaling_orders": "PASS",
+  "resume_without_recompute": "PASS",
+  "attempts_preserved": 7,
+  "scientific_pass": false,
+  "result_sha256": "924cb1be736b4204265f14eaba22e1e9f30c2bf9154ef13b8cfba8f5b7510c46"
+}

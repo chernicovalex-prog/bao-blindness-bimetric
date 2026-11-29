@@ -1,0 +1,141 @@
+{
+  "all_fitted_regressions_true": true,
+  "checkpoints": {
+    "bimetric_fitted": {
+      "complete": true,
+      "completed_utc": "2026-11-28T15:41:52.594978+00:00",
+      "fingerprint": {
+        "cmb_py_sha256": "2e3610718c6de1e5c5a0c83b149ed75a68fa376aee560d200e3f63882afe81c0",
+        "core_py_sha256": "6636ea2520b5eaa5f9f6718cd7594c4bd77f918e9959a7e79c8a0876ad7735ae",
+        "covariance_sha256": "44f1601bd63a8f5ab507d987d1028342247edcbcd3c86a86ec17fb04e1d72a5b",
+        "data_vector_sha256": "93b77d47c735d2329cf2c5eee177b1ec71e6ab245e75c65eb3e23214fa091590",
+        "driver_sha256": "db89e9b98d2878f0dd6fde03aa256d33737d8b0aaefbc0c5e4aeeb0e9ee83a0f",
+        "schema": "ZREC_PAIRED_SENSITIVITY_V1"
+      },
+      "protocol": "fitted",
+      "result": {
+        "Omega_L": 0.699,
+        "Omega_m_closure": 0.303027796030993,
+        "R": 1.7503484656067276,
+        "chi2": 0.0001702627819509077,
+        "ell_a": 301.77004197340017,
+        "h": 0.6868767439372414,
+        "model": "bimetric_benchmark_lambda0",
+        "omega_b": 0.022372206248204404,
+        "theta_deg": 6.1,
+        "z_rec": 1091.956340609385
+      },
+      "task": "bimetric_fitted"
+    },
+    "bimetric_fixed": {
+      "complete": true,
+      "completed_utc": "2026-11-28T15:41:53.000126+00:00",
+      "fingerprint": {
+        "cmb_py_sha256": "2e3610718c6de1e5c5a0c83b149ed75a68fa376aee560d200e3f63882afe81c0",
+        "core_py_sha256": "6636ea2520b5eaa5f9f6718cd7594c4bd77f918e9959a7e79c8a0876ad7735ae",
+        "covariance_sha256": "44f1601bd63a8f5ab507d987d1028342247edcbcd3c86a86ec17fb04e1d72a5b",
+        "data_vector_sha256": "93b77d47c735d2329cf2c5eee177b1ec71e6ab245e75c65eb3e23214fa091590",
+        "driver_sha256": "db89e9b98d2878f0dd6fde03aa256d33737d8b0aaefbc0c5e4aeeb0e9ee83a0f",
+        "schema": "ZREC_PAIRED_SENSITIVITY_V1"
+      },
+      "protocol": "fixed",
+      "result": {
+        "Omega_L": 0.699,
+        "Omega_m_closure": 0.30302094496140053,
+        "R": 1.7502676810300422,
+        "chi2": 0.0011224634568400243,
+        "ell_a": 301.77010927077004,
+        "h": 0.6852230883658339,
+        "model": "bimetric_benchmark_lambda0",
+        "omega_b": 0.022374102893669687,
+        "theta_deg": 6.1,
+        "z_rec": 1090.0
+      },
+      "task": "bimetric_fixed"
+    },
+    "reference_fitted": {
+      "complete": true,
+      "completed_utc": "2026-11-28T15:41:45.489105+00:00",
+      "fingerprint": {
+        "cmb_py_sha256": "2e3610718c6de1e5c5a0c83b149ed75a68fa376aee560d200e3f63882afe81c0",
+        "core_py_sha256": "6636ea2520b5eaa5f9f6718cd7594c4bd77f918e9959a7e79c8a0876ad7735ae",
+        "covariance_sha256": "44f1601bd63a8f5ab507d987d1028342247edcbcd3c86a86ec17fb04e1d72a5b",
+        "data_vector_sha256": "93b77d47c735d2329cf2c5eee177b1ec71e6ab245e75c65eb3e23214fa091590",
+        "driver_sha256": "db89e9b98d2878f0dd6fde03aa256d33737d8b0aaefbc0c5e4aeeb0e9ee83a0f",
+        "schema": "ZREC_PAIRED_SENSITIVITY_V1"
+      },
+      "protocol": "fitted",
+      "result": {
+        "chi2": 3.8790482603591707e-16,
+        "h": 0.6756782359945153,
+        "model": "flat_LCDM_reference",
+        "omega_b": 0.02237100000106386,
+        "omega_m_physical": 0.14298336095075,
+        "z_rec": 1091.9593688490286
+      },
+      "task": "reference_fitted"
+    },
+    "reference_fixed": {
+      "complete": true,
+      "completed_utc": "2026-11-28T15:41:45.319461+00:00",
+      "fingerprint": {
+        "cmb_py_sha256": "2e3610718c6de1e5c5a0c83b149ed75a68fa376aee560d200e3f63882afe81c0",
+        "core_py_sha256": "6636ea2520b5eaa5f9f6718cd7594c4bd77f918e9959a7e79c8a0876ad7735ae",
+        "covariance_sha256": "44f1601bd63a8f5ab507d987d1028342247edcbcd3c86a86ec17fb04e1d72a5b",
+        "data_vector_sha256": "93b77d47c735d2329cf2c5eee177b1ec71e6ab245e75c65eb3e23214fa091590",
+        "driver_sha256": "db89e9b98d2878f0dd6fde03aa256d33737d8b0aaefbc0c5e4aeeb0e9ee83a0f",
+        "schema": "ZREC_PAIRED_SENSITIVITY_V1"
+      },
+      "protocol": "fixed",
+      "result": {
+        "chi2": 1.0051696847535075e-16,
+        "h": 0.6739412320863332,
+        "model": "flat_LCDM_reference",
+        "omega_b": 0.02237100000124024,
+        "omega_m_physical": 0.1423131199224958,
+        "z_rec": 1090.0
+      },
+      "task": "reference_fixed"
+    }
+  },
+  "comparison": {
+    "fitted": {
+      "delta_chi2_bimetric_minus_reference": 0.0001702627819505198
+    },
+    "fixed": {
+      "delta_chi2_bimetric_minus_reference": 0.0011224634568399237
+    },
+    "fixed_minus_fitted": {
+      "bimetric_Omega_m_closure": -6.851069592472836e-06,
+      "bimetric_R": -8.078457668547756e-05,
+      "bimetric_chi2": 0.0009522006748891166,
+      "bimetric_ell_a": 6.729736986699209e-05,
+      "bimetric_h": -0.0016536555714075085,
+      "bimetric_omega_b": 1.8966454652831477e-06,
+      "delta_chi2": 0.000952200674889404,
+      "reference_chi2": -2.8738785756056634e-16
+    }
+  },
+  "complete": true,
+  "completed_utc": "2026-11-28T15:41:53.507643+00:00",
+  "fingerprint": {
+    "cmb_py_sha256": "2e3610718c6de1e5c5a0c83b149ed75a68fa376aee560d200e3f63882afe81c0",
+    "core_py_sha256": "6636ea2520b5eaa5f9f6718cd7594c4bd77f918e9959a7e79c8a0876ad7735ae",
+    "covariance_sha256": "44f1601bd63a8f5ab507d987d1028342247edcbcd3c86a86ec17fb04e1d72a5b",
+    "data_vector_sha256": "93b77d47c735d2329cf2c5eee177b1ec71e6ab245e75c65eb3e23214fa091590",
+    "driver_sha256": "db89e9b98d2878f0dd6fde03aa256d33737d8b0aaefbc0c5e4aeeb0e9ee83a0f",
+    "schema": "ZREC_PAIRED_SENSITIVITY_V1"
+  },
+  "fitted_regression": {
+    "fitted_bimetric_chi2_matches_saved": true,
+    "fitted_bimetric_h_matches_saved": true,
+    "fitted_bimetric_omega_b_matches_saved": true,
+    "fitted_reference_chi2_matches_saved": true
+  },
+  "not_reproduced": "Bansal-Huterer CAMB-recomputed means/covariance without fixed z_star.",
+  "schema": "ZREC_PAIRED_SENSITIVITY_V1",
+  "scientific_pass": false,
+  "scope": "Same published Bansal-Huterer vector/covariance; only model-side z_rec rule changes.",
+  "status": "COMPLETE_PAIRED_SENSITIVITY",
+  "workers": 3
+}

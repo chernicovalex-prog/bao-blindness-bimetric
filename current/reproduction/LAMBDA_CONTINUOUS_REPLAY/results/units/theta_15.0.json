@@ -1,0 +1,63 @@
+{
+  "accepted": true,
+  "best": {
+    "chi2": 9.881095843776896e-19,
+    "h": 0.6987625000305213,
+    "lambda": 0.6500858440010753,
+    "message": "Optimization terminated successfully.",
+    "nfev": 317,
+    "nit": 174,
+    "start_lambda": 0.25,
+    "status": 0,
+    "success": true,
+    "wb": 0.02237100000001019
+  },
+  "fingerprints": {
+    "cmb_source_sha256": "2e3610718c6de1e5c5a0c83b149ed75a68fa376aee560d200e3f63882afe81c0",
+    "core_source_sha256": "6636ea2520b5eaa5f9f6718cd7594c4bd77f918e9959a7e79c8a0876ad7735ae",
+    "environment_sha256": "00dafac55308ba4dc9b15ae26b9d80bc2bd65a66fb8102e978a2afd226340d5e",
+    "protocol_sha256": "cc2229efc73709e0bdc9f25b7310a693b57627da8f27a1a559712fa4c7d3b86f",
+    "script_sha256": "69d11ce56a074b135682f7af8131ddc7688d40062c2388e36d146f55ae1f922f"
+  },
+  "run_id": "LAMBDA_CONTINUOUS_REPLAY_R1",
+  "runs": [
+    {
+      "chi2": 9.881095843776896e-19,
+      "h": 0.6987625000305213,
+      "lambda": 0.6500858440010753,
+      "message": "Optimization terminated successfully.",
+      "nfev": 317,
+      "nit": 174,
+      "start_lambda": 0.25,
+      "status": 0,
+      "success": true,
+      "wb": 0.02237100000001019
+    },
+    {
+      "chi2": 1.0602211008767422e-18,
+      "h": 0.6987625000303923,
+      "lambda": 0.6500858440145436,
+      "message": "Optimization terminated successfully.",
+      "nfev": 304,
+      "nit": 163,
+      "start_lambda": 0.5,
+      "status": 0,
+      "success": true,
+      "wb": 0.022370999999907232
+    },
+    {
+      "chi2": 2.5299580753017093e-18,
+      "h": 0.69876250003001,
+      "lambda": 0.6500858440074471,
+      "message": "Optimization terminated successfully.",
+      "nfev": 274,
+      "nit": 149,
+      "start_lambda": 0.75,
+      "status": 0,
+      "success": true,
+      "wb": 0.022370999999837608
+    }
+  ],
+  "status": "COMPLETE",
+  "theta": 15.0
+}

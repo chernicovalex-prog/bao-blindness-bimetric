@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "paired_current_reviewer": "PASS",
+  "canonical_vs_instrumented_cmb": "PASS",
+  "h_boundary_diagnosis": "PASS",
+  "extended_bounded_profile": "PASS",
+  "new_h_boundary_not_contacted": true,
+  "resume": "PASS",
+  "best_Omega_L": 0.8398691309800983,
+  "best_joint_delta": 944.5047931553647,
+  "result_sha256": "302daa3fa056f46dc0ec2797c99ec7a9209b4dae2e1b635a282142aed817e8a4",
+  "scientific_pass": false
+}

@@ -1,11 +1,38 @@
 \appendix
 \setcounter{table}{0}\renewcommand{\thetable}{A\arabic{table}}
+\setcounter{figure}{0}\renewcommand{\thefigure}{A\arabic{figure}}
 
-\section{Supplementary tables}\label{app:tables}
+\section{Supplementary conventions and numerical tables}\label{app:tables}
+This appendix retains the full-precision and technical material that supports the main text. No result here enlarges the scanned domains or the scope statements of Sec.~\ref{sec:scope}.
 
-\begin{table}[h]
+
+\begin{table}[H]
+\centering\small
+\caption{Benchmark conventions used throughout.}\label{tab:conv}
+\renewcommand{\arraystretch}{1.28}
+\begin{tabularx}{\textwidth}{@{}l l l X@{}}
+\toprule
+Quantity & Value & Applies to & Note\\
+\midrule
+$\Orad$ & $5.38\times10^{-5}$ & BAO & photons only (DESI DR2)\\
+$\Orad$ & $9.08\times10^{-5}$ & SNe, scalar & fixed fraction; $=\omega_r/h^2$ at $h=0.678$, $\omega_r=4.1769773884053336\times10^{-5}$\\
+$\Orad$ & $\omega_r/h^2$ & CMB & $h$-dependent; photons only below the neutrino join, $+N_{\mathrm{eff}}$ above\\
+$\Om$ (closure) & $0.30439$ & BAO & self-consistent $z=0$ (photons only)\\
+$\Om$ (closure) & $0.30435$ & SNe, scalar & self-consistent $z=0$ ($N_{\mathrm{eff}}=3.046$)\\
+$\Om$ (closure) & $0.30303$ & CMB & neutrinos \emph{excluded} from the closure and added as $\omega_\nu/h^2$; at the fitted $h$ (Table~\ref{tab:A5})\\
+$\Om$ (CMB ref.) & $0.3029$ & Table~\ref{tab:A1b} & at reference $h=0.678$\\
+$\Omega(0)$ & $0.3044455$ & Appendix~\ref{app:pseudo} & $\Om+\Orad$ (full-precision BAO closure $0.30439172$)\\
+$z_{\mathrm{rec}}$ & Hu--Sugiyama & CMB & fitted $(\omega_b,\omega_m)$\\
+$\OL$ & $0.699$ & all & anchor (profiled in Sec.~\ref{sec:anchor})\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
+\begin{table}[H]
 \centering\small
 \caption{$B$-parameters at the benchmark ($\theta=6.1\deg$, $\mFP/H_0=25$, $\alpha=0$, $\beta=3$, $\OL=0.699$, $\Orad=9.08\times10^{-5}$).}\label{tab:A1}
+\renewcommand{\arraystretch}{1.25}
 \begin{tabular}{@{}lrl@{}}
 \toprule
 Parameter & Value & Formula\\
@@ -20,9 +47,10 @@ $B_1^2$ & $796.94$ & \\
 \end{tabular}
 \end{table}
 
-\begin{table}[h]
+
+\begin{table}[H]
 \centering\small
-\caption{Rigidity of the anchor-implied $\Om$ over the $(\alpha,\beta)$ grid: $\Om$ from the quartic closure at $z=0$ ($\theta=6.1\deg$; CMB convention, neutrinos excluded from $\Om$, reference $h=0.678$). The cell $(\alpha,\beta)=(-1,1)$ carries no finite branch (the degenerate locus $1+2\alpha+\beta=0$, $B_1=0$) and is marked ``--'' rather than filled with a number, consistently with \cref{sec:baores}.}\label{tab:A1b}
+\caption{Rigidity of the anchor-implied $\Om$ over the $(\alpha,\beta)$ grid: $\Om$ from the quartic closure at $z=0$ ($\theta=6.1\deg$; CMB convention, neutrinos excluded from $\Om$, reference $h=0.678$). The cell $(\alpha,\beta)=(-1,1)$ carries no finite branch (the degenerate locus $1+2\alpha+\beta=0$, $B_1=0$) and is marked ``--'' rather than filled with a number, consistent with Sec.~\ref{sec:baores}.}\label{tab:A1b}
 \begin{tabular}{@{}rcccc@{}}
 \toprule
 $\alpha\backslash\beta$ & $1$ & $2$ & $3$ & $4$\\
@@ -35,14 +63,18 @@ $+1.0$ & $0.3029$ & $0.3029$ & $0.3029$ & $0.3029$\\
 \bottomrule
 \end{tabular}
 \end{table}
-The $(\alpha,\beta)$-dependent terms in $\ODE(0)$ are of order $(1-y(0))^2=2\times10^{-7}$. No choice of potential parameters within this class moves the anchor-implied $\Om$ towards the SNe-preferred $0.331$ ($z_{\rm HD}$, full covariance).
 
-\begin{table}[h]
+
+The $(\alpha,\beta)$-dependent terms in $\ODE(0)$ are of order $(1-y(0))^2=2\times10^{-7}$. No tested potential choice moves the closure density towards the full-covariance SNe preference $0.331$.
+
+
+\begin{table}[H]
 \centering\small
-\caption{$y(z)$ and $E^2(z)$: bimetric against \LCDM{}. The fractional correction is $\delta E^2=(E^2_{\rm bim}-E^2_{\Lambda{\rm CDM}})/E^2_{\Lambda{\rm CDM}}$ with the same radiation density ($\Orad=9.08\times10^{-5}$) and the same matter density ($\Om=0.3043547$) in both columns. Each column is closed on itself: the \LCDM{} column carries $\OL=1-\Om-\Orad=0.6955545$, the bimetric column $\OL=0.699$.}\label{tab:A2}
+\caption{$y(z)$ and $E^2(z)$: bimetric against \LCDM{}. The fractional correction is $\delta E^2=(E^2_{\mathrm{bim}}-E^2_{\Lambda{\mathrm{CDM}}})/E^2_{\Lambda{\mathrm{CDM}}}$ with the same radiation density ($\Orad=9.08\times10^{-5}$) and the same matter density ($\Om=0.3043547$) in both columns. Each column is closed on itself: the \LCDM{} column carries $\OL=1-\Om-\Orad=0.6955545$, the bimetric column $\OL=0.699$.}\label{tab:A2}
+\renewcommand{\arraystretch}{1.25}
 \begin{tabular}{@{}rcccc@{}}
 \toprule
-$z$ & $y(z)$ & $E^2_{\rm bim}$ & $E^2_{\Lambda{\rm CDM}}$ & $\delta E^2\ [\%]$\\
+$z$ & $y(z)$ & $E^2_{\mathrm{bim}}$ & $E^2_{\Lambda{\mathrm{CDM}}}$ & $\delta E^2\ [\%]$\\
 \midrule
 $0.00$ & $0.999512$ & $1.000000$ & $1.000000$ & $-0.0000$\\
 $0.10$ & $0.999350$ & $1.099643$ & $1.100784$ & $-0.1036$\\
@@ -57,58 +89,214 @@ $12.00$ & $0.442652$ & $666.804264$ & $671.956212$ & $-0.7667$\\
 \bottomrule
 \end{tabular}
 \end{table}
-The column difference is $E^2_{\rm bim}-E^2_{\Lambda{\rm CDM}}=+0.0034455-7.0575\,G(\delta(z))$: the $\Lambda$ offset of $+3.4\times10^{-3}$ is cancelled at $z=0$ by the interaction term through the closure $E^2(0)=1$ (net zero), the difference is $-0.74$ at $z=5$, and tends to $-14.11$ asymptotically (the interaction term $\sin^2\!\theta\,\mFP^2\,G(\delta)$ tends to $2\sin^2\!\theta\,\mFP^2=14.115$ as $\delta\to1$, overwhelming the $+0.0034455$ offset). The ``same radiation density'' clause alone does not fix the comparison, and both pieces of the offset are disclosed here. The maximum magnitude, $1.11\%$, is reached near $z=5$; within the BAO/SNe redshift ranges the correction is at most $1.04\%$. The correction is negative (the bimetric expansion is slower) at all $z>0$.
 
-\begin{table}[h]
+
+\begin{table}[H]
 \centering\small
-\caption{Effective dark-energy equation of state $w_{\rm DE}(z)$. The phantom regime ($w_{\rm DE}<-1$) holds on the positive-$\ODE$ branch up to the zero crossing; $\ODE\to0$ at $z=4.882$, producing a pole in $w_{\rm DE}$; beyond it $\ODE<0$, so the conventional dark-energy interpretation is no longer appropriate.}\label{tab:A3}
+\caption{Effective dark-energy equation of state $w_{\mathrm{DE}}(z)$. The phantom regime ($w_{\mathrm{DE}}<-1$) holds on the positive-$\ODE$ branch up to the zero crossing; $\ODE\to0$ at $z=4.882$, producing a pole in $w_{\mathrm{DE}}$; beyond it $\ODE<0$, so the conventional dark-energy interpretation is no longer appropriate.}\label{tab:A3}
 \begin{tabular}{@{}rrrrrrr@{}}
 \toprule
 $z$ & $0.0$ & $0.5$ & $1.0$ & $2.0$ & $3.0$ & $4.0$\\
 \midrule
-$w_{\rm DE}(z)$ & $-1.0050$ & $-1.0169$ & $-1.0411$ & $-1.1536$ & $-1.4610$ & $-2.5988$\\
+$w_{\mathrm{DE}}(z)$ & $-1.0050$ & $-1.0169$ & $-1.0411$ & $-1.1536$ & $-1.4610$ & $-2.5988$\\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\begin{table}[h]
+
+\begin{table}[H]
 \centering\small
-\caption{Accumulation of $D_M(z_{\rm rec})$ by redshift: fraction of the comoving distance contributed by $z\le z_{\rm check}$. The unscreened region ($z\lesssim12$, where $H<\mFP$) contributes $72.2\%$ of $D_M(z_{\rm rec})$ while spanning $\sim1\%$ of the redshift range.}\label{tab:A4}
+\caption{Accumulation of $D_M(z_{\mathrm{rec}})$ by redshift: fraction of the comoving distance contributed by $z\le z_{\mathrm{check}}$. The late-time modified region ($z\lesssim12$, where $H<\mFP$) contributes $72.2\%$ of $D_M(z_{\mathrm{rec}})$ while spanning $\sim1\%$ of the redshift range.}\label{tab:A4}
 \begin{tabular}{@{}rrl@{}}
 \toprule
-$z\le z_{\rm check}$ & $\%$ of $D_M(z_{\rm rec})$ & Regime\\
+$z\le z_{\mathrm{check}}$ & $\%$ of $D_M(z_{\mathrm{rec}})$ & Regime\\
 \midrule
-$1$ & $24.32$ & unscreened\\
-$5$ & $57.19$ & unscreened\\
-$10$ & $69.42$ & unscreened\\
-$12$ & $72.19$ & screening boundary\\
-$50$ & $87.85$ & screened\\
-$500$ & $98.51$ & screened\\
-$1090$ & $100.00$ & $z_{\rm rec}$ (last scattering)\\
+$1$ & $24.32$ & late-time modified\\
+$5$ & $57.19$ & late-time modified\\
+$10$ & $69.42$ & late-time modified\\
+$12$ & $72.19$ & order-of-magnitude marker $H=\mFP$\\
+$50$ & $87.85$ & early-background-suppressed\\
+$500$ & $98.51$ & early-background-suppressed\\
+$1090$ & $100.00$ & $z_{\mathrm{rec}}$ (last scattering)\\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\begin{table}[h]
+
+\begin{table}[H]
 \centering\small
-\caption{CMB $\theta$ scan: $\chi^2$ (equal to $\Dchi$ against the saturated free reference) at each angle under the adopted $\lambda=0$ protocol. $h$ is the best-fit value; $\Om$ is the CMB closure (neutrinos excluded from $\Om$ and added as $\omega_\nu/h^2$; $\Orad(h)=\omega_r/h^2$) at the fitted $h$ of the row, its growth with $\theta$ being the $\sin^2\!\theta\,\mFP^2G(y(0))$ dependence of the closure (values regenerated by \code{src/checks.py}). The $\lambda^*$ entries are local-parabola estimates from the five-point sweep at fixed $\theta$ (\code{results/cmb\_lambda\_theta\_sweep.json}). The quoted $0.0086$ at $10\deg$ is a parabolic residual; values below $\sim2.5$ at higher angles are the best of five sampled $\lambda$ values, not continuous certificates. The sweep supports structural saturation within the compressed diagnostic, not precise continuous vertices.}\label{tab:A5}
+\caption{CMB $\theta$ scan: $\chi^2$ (equal to $\Dchi$ against the saturated free reference) at each angle under the adopted $\lambda=0$ protocol. $h$ is the best-fit value; $\Om$ is the CMB closure (neutrinos excluded from $\Om$ and added as $\omega_\nu/h^2$; $\Orad(h)=\omega_r/h^2$) at the fitted $h$ of the row, its growth with $\theta$ being the $\sin^2\!\theta\,\mFP^2G(1-y(0))$ dependence of the closure. The $\lambda^*$ entries are continuous three-parameter fits at fixed $\theta$; every accepted replay has $\chi^2\lesssim2.3\times10^{-17}$. The original five-point sweep is retained separately and does not limit the precision of these continuous values.}\label{tab:A5}
 \begin{tabular}{@{}rrccl@{}}
 \toprule
-$\theta\ [\deg]$ & $\chi^2_{\rm bim}$ & $h$ & $\Om$ & $\lambda^*$\\
+$\theta\ [\deg]$ & $\chi^2_{\mathrm{bim}}$ & $h$ & $\Om$ & $\lambda^*$\\
 \midrule
 $6.1$ & $0.00017$ & $0.68688$ & $0.30303$ & $<0$ (boundary; data prefer a higher density)\\
-$10.0$ & $10.66599$ & $0.68925$ & $0.30897$ & $0.48$\\
-$12.2$ & $34.17418$ & $0.69116$ & $0.31370$ & $0.58$\\
-$15.0$ & $98.43996$ & $0.69430$ & $0.32128$ & $0.65$\\
-$18.3$ & $253.40524$ & $0.69915$ & $0.33264$ & $0.69$\\
-$20.0$ & $381.75291$ & $0.70222$ & $0.33962$ & $0.71$\\
-$25.0$ & $1052.78018$ & $0.71413$ & $0.36532$ & $0.74$\\
-$30.0$ & $2412.98481$ & $0.73206$ & $0.40039$ & $0.75$\\
+$10.0$ & $10.66599$ & $0.68925$ & $0.30897$ & $0.4862$\\
+$12.2$ & $34.17418$ & $0.69116$ & $0.31370$ & $0.5825$\\
+$15.0$ & $98.43996$ & $0.69430$ & $0.32128$ & $0.6501$\\
+$18.3$ & $253.40524$ & $0.69915$ & $0.33264$ & $0.6947$\\
+$20.0$ & $381.75291$ & $0.70222$ & $0.33962$ & $0.7101$\\
+$25.0$ & $1052.78018$ & $0.71413$ & $0.36532$ & $0.7409$\\
+$30.0$ & $2412.98481$ & $0.73206$ & $0.40039$ & $0.7609$\\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\section{Pseudocode for the \texorpdfstring{$E^2(0)$}{E2(0)} residual computation}\label{app:pseudo}
+
+\begin{table}[H]
+\centering\small
+\caption{Summary of scan results (per-probe $\Dchi$; CMB against the free three-parameter \LCDM{} reference, i.e.\ the absolute bimetric $\chi^2$).}\label{tab:scans}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Scan & BAO & SNe & CMB\\
+\midrule
+$(\alpha,\beta)$, 19 points & $0.1791$--$0.1794$ & $7.315$ (diag., flat), $2.936$ (full, flat) & $0.0000$--$0.0053$\\
+$\mFP/H_0$ & $0.179$ (flat) & $7.315$ (diag., flat), $2.936$ (full, flat) & $0.00017$--$0.2170$\\
+$\theta$ (baseline $6.1\deg$) & $0.179$ (self-consistent) & $7.315$ (diag.); $2.936$ (full) & $0.0002$\\
+$\theta$ (range $6.1$--$31.5\deg$; CMB to $30\deg$) & $0.179\to0.177$ (self-consistent); fixed-$\Om$ variant reaches $55.3$ & $7.315\to7.320$ (diag.); $2.936\to2.939$ (full) & $\to2412.98$ at $30\deg$\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
+\begin{table}[H]
+\centering\small
+\caption{Minimal scalar diagnostic at the adopted benchmark. The sign and dust-era zero crossing of $X$ locate the instability; no amplification amplitude is inferred. The formal $X(1090)$ extrapolation is discussed separately in the text.}\label{tab:minimal-scalar}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Quantity & Value\\
+\midrule
+$X(0)$ & $0.999996$\\
+$X(5)$ & $0.839634$\\
+$X(10)$ & $-0.466223$\\
+Gradient boundary $z_*$ & $7.8771$\\
+$H(z_*)$ & $14.5573\,H_0$\\
+Range of $z_*$ across the declared anchor set & $7.86$--$9.10$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}[H]
+\centering\small
+\caption{Paired effective-reference decomposition. R1 uses $\OL+\cos^2\theta\,\Omega_{\mathrm{tot}}$ with fixed reference densities; R2 additionally enforces $E^2(0)=1$. For each row, R1 density shift + R1 shape residual = total $\Dchi$. Reference densities are not refitted.}\label{tab:effective-decomposition}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Probe & Total $\Dchi$ & R1 density shift & R1 shape residual & R2 shape residual\\
+\midrule
+BAO & $0.1792316$ & $0.1796899$ & $-0.0004583$ & $-0.0006836$\\
+SNe full STAT+SYS & $2.9357483$ & $2.9346908$ & $0.0010575$ & $0.0015135$\\
+SNe diagonal & $7.3152047$ & $7.3135582$ & $0.0016465$ & $0.0023566$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}[H]
+\centering\small
+\caption{Covariance sensitivity for Pantheon+ at the adopted anchor. Only full STAT+SYS is used for the main-text results. The diagonal treatment is a sensitivity comparison, not a certified upper bound.}\label{tab:covariance-sensitivity}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Covariance & $\Omega_m^{\mathrm{LCDM}}$ & $\chi^2_{\mathrm{min}}$ & $\Dchi$\\
+\midrule
+Diagonal & $0.3502415$ & $697.2977$ & $7.3152047$\\
+Full STAT+SYS & $0.3314212$ & $1402.9210$ & $2.9357483$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\section{Anchor grids and calibration}\label{app:anchor-details}
+Table~\ref{tab:anchor} gives the per-probe anchor profile, while Table~\ref{tab:grid-minima} reconciles the coarse and fine grids. The associated figure and calibration details follow below.
+
+\begin{table}[H]
+\centering\small
+\caption{Anchor profile at $\theta=6.1\deg$ (per-probe and composite) under the adopted $\lambda=0$ CMB protocol. The joint column is a descriptive sum of per-probe $\Dchi$ against three different \LCDM{} references, not a joint likelihood. All values use the corrected neutrino convention.}\label{tab:anchor}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+$\OL$ & BAO & SNe & CMB & $S$\\
+\midrule
+$0.600$ & $100.57$ & $12.952$ & $150.50$ & $264.02$\\
+$0.620$ & $69.33$ & $6.659$ & $101.65$ & $177.64$\\
+$0.640$ & $42.47$ & $2.359$ & $60.28$ & $105.11$\\
+$0.660$ & $21.05$ & $0.215$ & $28.06$ & $49.32$\\
+$0.680$ & $6.37$ & $0.407$ & $7.10$ & $13.87$\\
+$0.699$ & $0.18$ & $2.936$ & $0.00$ & $3.12$\\
+$0.720$ & $4.32$ & $8.628$ & $10.22$ & $23.18$\\
+$0.740$ & $21.78$ & $17.140$ & $42.04$ & $80.96$\\
+$0.760$ & $56.00$ & $28.962$ & $101.20$ & $186.16$\\
+$0.780$ & $111.71$ & $44.426$ & $195.29$ & $351.43$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Coarse and fine-grid minima of the anchor profile at $\theta=6.1\deg$. The fine grid has spacing $0.004$ and does not contain $\OL=0.699$, so its composite value $3.13957$ at $0.696$ does not contradict the value $3.11515$ at $0.699$ on the coarse grid.}\label{tab:grid-minima}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Profile & Coarse-grid $\OL$ & Coarse-grid value & Fine-grid $\OL$ & Fine-grid value\\
+\midrule
+BAO & $0.699$ & $0.1792316$ & $0.704$ & $0.0237608$\\
+SNe & $0.660$ & $0.2150423$ & $0.668$ & $0.0006701$\\
+CMB & $0.699$ & $0.0001703$ & $0.700$ & $0.0253014$\\
+Composite $S$ & $0.699$ & $3.1151501$ & $0.696$ & $3.1395721$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig3_anchor_profile}
+\caption{Anchor profile at $\theta=6.1\deg$ under the adopted $\lambda=0$ CMB protocol. (a)~Per-probe and composite $S$ against $\OL$ (symmetric-logarithmic axis): BAO and CMB share a minimum at $\OL=0.699$, SNe prefer $\OL\simeq0.668$. (b)~Zoom on the composite profile with the $\Dchi=1$ and $\Dchi=3.84$ profile-curvature bands $[0.692,0.703]$ and $[0.687,0.708]$ about the vertex $\OL^*=0.6976$; the adopted benchmark $\OL=0.699$ is marked.}\label{fig:anchorprofile}
+\end{figure}
+
+
+The fine grid has spacing $0.004$ and does not contain $\OL=0.699$; hence the fine-grid value $3.13957$ at $0.696$ and the coarse-grid value $3.11515$ at $0.699$ are not contradictory. The refined continuous vertex is $\OL^*=0.6976$ with $S=3.046$.
+
+The Monte Carlo calibration uses 2000 synthetic realisations at the benchmark-as-truth point with the published covariances and the full per-probe profiling chain. Coverage of the true anchor is $68.3\%$ for the $\Delta S=1$ band and $95.35\%$ for the $\Delta S=3.84$ band, with the profile median at the true anchor. An offset-grid control with 1000 realisations gives $68.0\%$ and $95.3\%$. For 25 realisations, the linearised CMB path is compared with exact warm-started optimisation; the maximum bias is $3.895\times10^{-4}$ in $\Dchi$. The linearised path remains an approximation and is not relabelled as exact MC evidence.
+
+
+\section{Alternative bookkeeping and information criteria}\label{app:additional}
+The fixed-true-density full/diagonal audit corrections are $0.6369521$ and $1.0144452$, respectively. They are not R1 effective-model shape residuals. The BAO value $0.022$ belongs to a convention-specific diagnostic at the \LCDM{} best-fit density, not to the R1 decomposition. Likewise, the $1.11\%$ exact-background correction at fixed true density retains the leading density rescaling and must not be interpreted as compensation or as an effective-model residual.
+
+For completeness, the full split at $(12.2^\circ,0.7197)$ is BAO $4.1729789$ / SNe $8.5251434$ / CMB $7.1952620$, with joint $19.8933844$. Table~\ref{tab:theta30-fit} lists the accepted $30^\circ$ profile and its nested CMB coordinates.
+
+\begin{table}[H]
+\centering\small
+\caption{Profile at $\theta=30^\circ$. The BAO, SNe and CMB components are the per-probe deltas entering $S$; $h$ and $\omega_b$ are coordinates of the successful nested CMB fit.}\label{tab:theta30-fit}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Quantity & Value\\
+\midrule
+$\OL$ & $0.8398691309800983$\\
+Joint $S$ & $944.5047931553647$\\
+BAO component & $483.9403419303052$\\
+SNe component & $116.66128098219633$\\
+CMB component & $343.9031702428632$\\
+$h$ & $0.8834324814511294$\\
+$\omega_b$ & $0.020657477078859288$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The SNe convention variants are: $z_{\mathrm{CMB}}$ in both selection and distance integral, $N=1588$, $\Dchi=6.50$ and \LCDM{} $\Om=0.347$; changing only the integral gives $6.33$ at $\Om=0.346$; changing only the selection gives $3.10$. No additional intrinsic dispersion is introduced.
+
+\paragraph{Effective-law domain.}
+At $z=5$, the R1 relative residuals are $3.436535\times10^{-5}$ for the BAO photons-only convention and $3.444588\times10^{-5}$ for SNe $N_{\mathrm{eff}}$. At $z=12$, the corresponding values are $3.64448\times10^{-3}$ and $3.64929\times10^{-3}$. R3 gives about $5.97\times10^{-5}$ at $z=5$ and $3.67\times10^{-3}$ at $z=12$. These values quantify why R3 is restricted to the late observational window and is not extrapolated to recombination.
+
+\paragraph{DMS branch detail.}
+As $\lambda$ increases, the focused optimum first moves to $\theta=13.2436^\circ$ and then to the lower domain boundary $\theta=2^\circ$, close to the joint \LCDM{} reference. This branch movement is part of the comparator's protocol sensitivity; it is not a physical phase transition.
+
+\paragraph{Information-criterion note.}
+A BAO-only illustration uses $N=13$ and $\Dchi=0.1792316$. It gives a BIC difference of $-2.39$ when the fixed bimetric point is assigned one fewer parameter than the \LCDM{} reference, and $+7.87$ when all four bimetric parameters are counted as free. The benchmark was informed by previous analyses, some directions are unidentifiable and the usual BIC asymptotics are not established. These numbers explain why no BIC preference is reported.
+
+
+\section{Proofs and independent numerical certificates}\label{app:proofs}
+
+\subsection{Quartic coefficients and closure pseudocode}\label{app:pseudo}
 The quartic at redshift $z$, with $t=\tan^2\theta$, $m^2=\mFP^2$, $s^2=\sin^2\theta$ and $\Omega=\Om(1+z)^3+\Orad(1+z)^4$ \citep[][Eq.~5.5]{Hogas2021}, reads
 \begin{equation}
 \begin{aligned}
@@ -116,7 +304,7 @@ c_4&=t\,s^2m^2\beta, & c_3&=3tB_2-B_4, & c_2&=3(tB_1-B_3),\\
 c_1&=t(B_0+3\Omega)-3B_2, & c_0&=-B_1,
 \end{aligned}
 \end{equation}
-with $(B_0,\dots,B_4)$ from \citet[][Eq.~3.4a--e]{Hogas2021}. At the benchmark ($t=0.0114210$) the numerical values are $c_4=0.241813$, $c_3=27.480744$, $c_2=-62.550547$, $c_1=63.068553+0.034263\,(\Omega-\Omega(0))$, $c_0=-28.2301$, with $\Omega(0)=0.3044455$ the full non-DE density at $z=0$. These constants are regenerated by \code{src/checks.py}, which reconstructs $E^2(0)$ from them and asserts the closure.
+with $(B_0,\dots,B_4)$ from Högås and Mörtsell \citep[][Eq.~3.4a--e]{Hogas2021}. At the benchmark ($t=0.0114210$) the numerical values are $c_4=0.241813$, $c_3=27.480744$, $c_2=-62.550547$, $c_1=63.068553+0.034263\,(\Omega-\Omega(0))$, $c_0=-28.2301$, with $\Omega(0)=0.3044455$ the full non-DE density at $z=0$. These constants are reconstructed and asserted against the closure condition by the executable controls listed in Appendix~\ref{app:repro}.
 \begin{enumerate}
 \item Input: $\theta$, $\mFP$, $\alpha$, $\beta$, $\OL$, $\Orad$.
 \item Compute the $B$-parameters (\citealp{Hogas2021}, Eq.~3.4a--e).
@@ -125,54 +313,71 @@ with $(B_0,\dots,B_4)$ from \citet[][Eq.~3.4a--e]{Hogas2021}. At the benchmark (
 \item Round trip: recover $(\mFP^2,\OL,\alpha,\beta)$ from the $B$-parameters; agreement expected below $10^{-10}$.
 \end{enumerate}
 
-\section{Reproducibility}\label{app:repro}
-The code base \code{bimetric\_r28} reproduces every number in this paper from the public data files through documented staged commands, with per-stage return codes, SHA-256 provenance and resumable checkpoints rather than a single monolithic run. \code{src/checks.py} enforces 84 internal checks, \code{src/extra\_numbers.py} adds 69 further checks. The figure generator verifies 117 plotted-number assertions, and the self-similar reduction has 17 dedicated checks. Together these gates cover closure and the B-parameter round trip, probe-level references, scalar values, a Planck regression test, self-similar constants and exact $\varepsilon$-linearity, the ghost-free scan and certificate, plateau flatness, the $\ln(1+z_*)$ scaling and the Monte-Carlo anchor calibration. An independent background implementation (\code{src/independent\_bg.py}) agrees with the canonical solver to $4\times10^{-15}$. Machine-readable assertions accompany the code. The solver raises on failure everywhere; there is no silent fallback. The pipeline is deterministic (fixed grids and seeds, one core per stage).
 
-\section{Self-similar reduction: reduced quartic, lemmas, checks}\label{app:selfsim}
-This appendix records only the benchmark specialization used by the pipeline, with exact algebraic/root certificates where stated and numerical cross-checks (17 dedicated checks); arbitrary interaction parameters are not claimed. The reduced problem works directly with the coefficients \eqref{eq:quartic-coeffs} and is independent of the full quartic solver except for the cross-checks. The three lemmas, in the form the checks enforce them, are as follows.
 
-\textbf{Lemma 1 (exact reduction).} After division by $\sin^2\!\theta\,\mFP^2$ the quartic has the coefficients
-\begin{equation}
-\begin{aligned}
-c_4&=t\beta,\qquad c_0=-(1+2\alpha+\beta),\qquad
-c_2=3\bigl[t(1+2\alpha+\beta)-\beta\bigr],\\
-c_3&=-3t(\alpha+\beta)+(1-\alpha+\beta)-3t\varepsilon,\\
-c_1&=t\bigl[-(3+3\alpha+\beta)+3u\bigr]+3(\alpha+\beta)+3t\varepsilon,
-\end{aligned}\label{eq:quartic-coeffs}
-\end{equation}
-and the $\varepsilon$-dependence is exactly linear,
-\begin{equation}
-P(y;u,\varepsilon)=P(y;u,0)+3t\varepsilon\,(y-y^3),\label{eq:Peps}
-\end{equation}
-with no $O(\varepsilon^2)$ remainder. The universal root $y(u)$ is obtained by Brent's method on \eqref{eq:quartic-coeffs} at $\varepsilon=0$; $\dd y/\dd u=-3ty/(\partial_yP)$ and $\dd y/\dd N=-3u\,\dd y/\dd u=9tuy/(\partial_yP)$ follow by implicit differentiation (the factor $y$ in $\partial P/\partial u$ is mandatory). Gates: for three test $\varepsilon$ the coefficient shifts are $\Delta c_3=-3t\varepsilon$, $\Delta c_1=+3t\varepsilon$, all others zero to machine precision; $\dd y/\dd N$ from this formula matches finite differences of $y(u)$ to $4\times10^{-11}$.
 
-\textbf{Algebraic ghost-free certificate (benchmark).} For $t=\tan^2(6.1\deg)$ define
-\begin{equation*}
-\begin{aligned}
-F_2&=3y^2-6y+4,\qquad g=8y^3-9y^2+4,\qquad F_3=3ty^2F_2+g,\\
-F_4&=4+(6t-5)y+(4-6t)y^2+3ty^3 .
-\end{aligned}
-\end{equation*}
-On $0<y<1$, $F_2=3(y-1)^2+1>0$ and $g\ge37/16>0$, hence $F_3>0$ for $t>0$. Writing $F_4=Q(y)+3ty^3$ with $Q=4+(6t-5)y+(4-6t)y^2$, an exact rational enclosure of $t$ certifies $Q>0$: its interior-vertex minimum is positive and increases for $0<t<1/2$. Thus $F_4>0$. The reduced $\varepsilon=0$ quartic gives $N_4=3tuy-P=(1-y)F_4$, so $\dd y/\dd N=3yN_4/F_3\ge0$ on the open benchmark branch. All sign decisions use exact rational arithmetic in \code{src/certify\_ghost\_full\_branch.py}; the full-model numerical scan is a separate cross-check, not a claim of exact full-model proof. This reduced certificate does not assert $X\ge0$ or full viability.
 
-\textbf{Lemma 2 (boundary).} The reduced universal $X_{\rm red}(u)$ is positive as $u\to0$, crosses zero once at $u_*=30.337301$ (benchmark branch, $\varepsilon=0$), stays negative thereafter, and tends to the analytic asymptote $-1$ (dominant balance $y\sim(1+2\alpha+\beta)/(3tu)$: $T_1\to1$, $T_2\to3$; verified at $u=10^8$ to $3.5\times10^{-6}$). Numerical monotonicity on the scanned branch is a cross-check, not the uniqueness argument. The boundary function is rational in $y$: solving the quartic for $u$ (it enters $c_1$ linearly),
-\begin{equation*}
-u(y)=\frac{(1-y)\bigl(3ty^3-6ty^2+6ty+4y^2-5y+4\bigr)}{3ty},
-\end{equation*}
-and the frequency reduces exactly (symbolically verified to $10^{-14}$) to
-\begin{equation*}
-X(y)=-\frac{Q(y)}{\bigl(3y^2-6y+4\bigr)A(y)^2},\qquad
-A(y)=9ty^4-18ty^3+12ty^2+8y^3-9y^2+4,
-\end{equation*}
-where $Q$ is the following degree-10 polynomial in $(t,y)$:
-\begin{equation*}
-\begin{aligned}
-Q(y)={}&64+(-288+192t)y+(744-912t)y^2+(-1376+2304t)y^3\\
-&+(1746-4140t+288t^2)y^4+(-1542+5340t-1296t^2)y^5\\
-&+(979-4842t+2376t^2)y^6+(-432+2976t-2376t^2)y^7\\
-&+(96-1152t+1404t^2)y^8+(216t-486t^2)y^9+81t^2y^{10}.
-\end{aligned}
-\end{equation*}
-The same coefficient list is machine-readable as \code{src/selfsim.py:q\_coeffs} (stored there in descending-power order). Both denominator factors are strictly positive on $0<y<1$, so the zeros of $X$ on the branch are exactly the roots of $Q$. At the benchmark $t$, exact rational Sturm sequences give one root in $(0,1)$, independently confirmed by \code{sympy.count\_roots}. Moreover, this is an exact interval result rather than only a check at a chosen rational representative: $Q(0)=64$, $Q(1)=-9(t+1)^2\neq0$ on the whole certified interval, and the discriminant of $Q(y)$ with respect to $y$ is nonzero. Therefore the adopted decimal $t=\tan^2(6.1^\circ)$ is covered by an exact interval uniqueness certificate for the reduced polynomial. The numerical estimate is $y_*\simeq0.705464788$. The branch map $y\leftrightarrow u$ is one-to-one: the algebraic certificate gives $\dd y/\dd N\ge0$, strictly positive on $0<y<1$. Combining this bijection with the positive denominator, exactly one Sturm root, and the endpoint signs $X>0$ as $u\to0$ and $X\to-1$ as $u\to\infty$ certifies existence and uniqueness of the crossing. Numerical monotonicity and full-model agreement are cross-checks. The full-model $X$ at finite $z$ carries the additive radiation correction $\rho(z)$ (so the numerical monotonicity statement is made for $X_{\rm red}$ only). Polynomial boundary conditions for restricted submodels exist in the literature (a quintic in $y$ for the $\beta_1$-$\beta_2$ model, \citealp[Eq.~39]{Akrami2015}; closed algebraic eigenfrequencies with a Descartes count, \citealp{Konnig2014}); the rational representative for the full model (all $B_n\neq0$) and its Sturm count are new here. The full model at $\mFP/H_0=2000$, $\Orad=0$, reproduces $u_*$ to $10^{-5}$ and the plateau ratio $H(z_*)/\mFP$ to $5\times10^{-8}$.
+\subsection{Early-time background lemma}\label{app:early-lemma}
+On the finite branch, the early history approaches \LCDM{} with constant $B_0/3$, without using $z_V$. Define $K=\sin^2\theta\,m_{\mathrm{FP}}^2$ and $G(\delta)=\delta(1+\alpha\delta+\beta\delta^2/3)$. Only $c_1$ in the quartic depends on $\Omega_{\mathrm{tot}}$, linearly with positive slope $3\tan^2\theta$. Since $P(0)=-B_1<0$ and $P(\varepsilon)>0$ at sufficiently large $\Omega_{\mathrm{tot}}$ for every fixed $\varepsilon>0$, a root exists in $(0,\varepsilon)$; hence $y\to0$ and $\delta\to1$. At sufficiently large $c_1>4|c_4|+3|c_3|+2|c_2|$, we have $P'(y)\ge c_1-4|c_4|-3|c_3|-2|c_2|>0$ on $[0,1]$, so the root is unique there. The pipeline selects the smallest positive root, which is precisely the root whose limit is established here. This early-time argument alone does not establish finite-$z$ continuity; that follows from the global derivative bound in Sec.~\ref{sec:theory} and the numerical certificate below. Moreover $y=B_1/c_1+O(c_1^{-3})$.
 
-\textbf{Lemma 3 (constants).} With $F(\varepsilon)=u_*(\varepsilon)-G(\delta_*(\varepsilon))$ the Friedmann equation at the boundary reads $H^2(z_*)=\sin^2\!\theta\,\mFP^2F(\varepsilon)+\OL$; expanding $F$ to first order at $\varepsilon=0$ at fixed $\OL$ gives \eqref{eq:Hlaw} with $\kappa=1+F'(0)$. Gates (one line): $c=0.582199$, $\kappa=0.374329$ (central differences, step $10^{-5}$ in $\varepsilon$; the decomposition $1-0.626809+0.001138$ is recovered term by term); the plateau is flat to $9\times10^{-7}$ over $\mFP/H_0=500$--$8000$ at $\Orad=0$; the scaling slope of $\ln(1+z_*)$ against $\ln\mFP$ is $0.6669\pm0.0025$ against $2/3$ (the $0.6665$ quoted in \cref{sec:selfsim} is the independent measurement of the \cref{sec:growth} scan); \eqref{eq:Hlaw} reproduces the full-model $H(z_*)$ at the benchmark to $+4.6\times10^{-4}$ relative; the master equation \eqref{eq:master} reconstructs $z_*$ from the reduced problem alone across $\mFP/H_0=3$--$200$ with a residual of $0.49\%$ at most; and the ghost-free check scans $\dd y/\dd N$ over $0\le z\le1090$ on the full branch: $\dd y/\dd N(0)=1.4648\times10^{-3}$, minimum $5.104\times10^{-6}$ at $z=1090$. Applicability: the asymptotic H-law and first-order master expansion assume $\varepsilon\ll1$, $\rho\ll1$. Practical reduced-model tests extend to $\varepsilon\lesssim1$; approximate numerical linearity of $u_*(\varepsilon)$ persists to $\varepsilon\sim7$, without enlarging the asymptotic domain. The radiation term reaches $\rho(1090)\sim0.3$. Negative result, enforced by construction: there is no $I_1$ check -- the $\OL$ and radiation terms of the growth integrand do not reduce to functions of $u$.
+For $\alpha=0,\beta=3$, $B_0/3=\Omega_\Lambda-2K$, so the exact early-time reference is $E^2_{\mathrm{early}}=\Omega_{\mathrm{tot}}+\Omega_\Lambda-2K$. This differs from the operational split-test reference $E^2_{\mathrm{scr}}=\Omega_{\mathrm{ng}}+\Omega_\Lambda$ defined in the CMB section. The exact residual is
+\[
+R=E^2-E^2_{\mathrm{early}}=K[2-G(\delta)].
+\]
+More generally, the residual identity alone holds whenever $3\alpha+\beta=3$. The following inequalities are deliberately restricted to the benchmark $\alpha=0,\beta=3$; they are not asserted on the whole identity domain. For this benchmark $G(\delta)=\delta+\delta^3$, so $0<G(\delta)<2$ for $0<\delta<1$ and $0<R<2K$. Here $2K$ is a global supremum approached only as $\delta\to0$ near the late-time attractor $y\to1$, not an attained maximum on the open branch. Early-time suppression corresponds to the opposite limit, $\delta\to1$, where $R\to0$. Whenever $E^2_{\mathrm{early}}>0$, $0<R/E^2_{\mathrm{early}}<2K/(\Omega_{\mathrm{tot}}+B_0/3)\to0$. For the same benchmark, sharper bounds are $2Ky<R<4Ky$, with $y=B_1/(3\tan^2\theta\,\Omega_{\mathrm{tot}})+O(\Omega_{\mathrm{tot}}^{-2})$ and $R/E^2_{\mathrm{early}}\sim B_1^2/(3\tan^2\theta\,\Omega_{\mathrm{tot}}^2)$. This is a background result only: it proves neither nonlinear screening nor perturbative stability or CMB-likelihood applicability.
+
+
+
+\subsection{Numerical root-continuity certificate}\label{app:root-continuity}
+The analytic argument in the theoretical framework is supplemented by an independent numerical check in the BAO photons-only, SNe/scalar and CMB conventions, including the CMB fit-range endpoints $h=0.55$ and $0.88$ and the fitted benchmark $h$. In all five cases the global minimum is $P_y=16.024436183595135$ at $y=0.748850753023854$, exactly one positive real root is found on the tested $z\ge0$ grids, and $dy/d\ln a>0$. Direct root enumeration and the solver differ by at most $3.55\times10^{-15}$. One-sided analytic limits at the CMB neutrino join agree to at most $3.64\times10^{-12}$. These are certificates for the stated benchmark domain, not a proof for arbitrary bimetric parameters. The protocol, code and outputs are mapped in Appendix~\ref{app:repro}.
+
+
+
+
+\subsection{Independent series derivation}
+A direct symbolic derivation, performed independently of external review code, confirms the coefficients entering the displayed large-$m$ expansion, the R1/R3 residuals and remainder orders, the early-time balance and the $m$-scaling statements. Numerical checks use both BAO and SNe radiation conventions. The corresponding machine-readable validation is listed in Appendix~\ref{app:repro}; it is a scoped algebraic control.
+
+
+\section{Technical limitations}\label{app:limitations}
+\begin{enumerate}
+\item \textbf{BAO reduction.} The published three-dimensional distances inherit fiducial-cosmology assumptions, and the quoted $H_0$ uses a GR-calibrated sound horizon. No 2D-BAO reanalysis is performed.
+\item \textbf{SNe convention and dataset dependence.} The main result uses Pantheon+ with full covariance and its standard redshift convention. Other compilations or conventions can shift the preferred density and penalty.
+\item \textbf{Compressed CMB.} The likelihood is not a full bimetric Boltzmann, ISW, lensing or growth calculation. Fixed-$z_{\mathrm{rec}}$ and neutrino-join sensitivity tests quantify only the stated approximations.
+\item \textbf{Anchor inference.} Profiling is not marginalisation. The synthetic coverage calibration applies to the benchmark-as-truth statistic and does not prove general Wilks behaviour.
+\item \textbf{Domain boundaries.} BAO/SNe insensitivity, interaction rigidity and mass statements apply only to the reported grids. The value at the upper tested mass is not an optimum or plateau certificate.
+\item \textbf{Scalar diagnostic.} The calculation uses a linear/WKB sub-horizon expression. The high-redshift value is a formal extrapolation, and neither nonlinear saturation nor observational propagation is computed.
+\item \textbf{Non-distance constraints.} Additional mass-dependent bounds on $\theta$, including big bang nucleosynthesis \citep{Hogas2021BBN}, lie outside the distance-probe scope.
+\end{enumerate}
+
+
+\section{Reproducibility and artifact map}\label{app:repro}
+All internal file references are collected here rather than repeated in the scientific narrative. The package distinguishes source code, frozen inputs, derived outputs and execution evidence. Canonical numerical results are archived in \path{qa/FROZEN_NUMBERS.json}, and figure inputs are mapped in \path{qa/ARTIFACT_MAP.json}.
+
+\subsection{Execution route}
+The staged entry point is
+\begin{verbatim}
+cd reproduction/CANDIDATE_A
+python3 -m pip install -r requirements.txt
+bash run_all.sh
+\end{verbatim}
+Each stage uses fixed grids and seeds, one BLAS thread and resumable checkpoints where applicable. Effective-reference, root, series and THETA30 modules have separate drivers. Execution evidence includes the exact command, working directory, environment, return code, stdout/stderr and SHA-256 fingerprints.
+
+\subsection{Artifact map}
+\begin{itemize}
+\item \textbf{Background and mechanism figures:} generated by \path{reproduction/CANDIDATE_A/src/make_figures.py}. The effective-reference input is \path{reproduction/EFFECTIVE_REFERENCE/results/effective_reference.json}.
+\item \textbf{CMB transplant figure:} generated from \path{reproduction/CANDIDATE_A/results/cmb_lambda_theta_sweep.json}; the DMS result is \path{reproduction/HM_JOINT_LAMBDA_GRID/results/lambda_grid_comparison.json}; continuous lambda replay is \path{reproduction/LAMBDA_CONTINUOUS_REPLAY/results/lambda_continuous_replay.json}.
+\item \textbf{Anchor-plane figure and per-theta table:} \path{reproduction/CANDIDATE_A/results/anchor_scan_editorial.json}, produced by \path{reproduction/THETA30_GRID_REFIT/theta30_grid_refit_h110.py}. Only the theta=30 CMB-dependent blocks differ from the base \path{reproduction/CANDIDATE_A/results/anchor_scan.json}.
+\item \textbf{THETA30 profile:} \path{reproduction/THETA30_HBOUNDARY_CHECK/results/extended_profile.json}. The independent same-domain diagnostic is \path{reproduction/THETA30_GRID_REFIT/results/boundary_diagnostic.json}, and the complete extended-domain result is \path{reproduction/THETA30_GRID_REFIT/results_h110/theta30_grid_refit.json}.
+\item \textbf{Focused joint table:} \path{reproduction/HM_JOINT_BRIDGE/results/comparison.json}.
+\item \textbf{Anchor calibration and appendix profile:} \path{reproduction/CANDIDATE_A/results/anchor_scan.json}, \path{reproduction/CANDIDATE_A/results/profile_calibration.json} and \path{reproduction/CANDIDATE_A/results/cmb_linbias_check.json}.
+\item \textbf{SNe variants and covariance mapping:} \path{reproduction/CANDIDATE_A/results/sne_variants.json} and \path{reproduction/CANDIDATE_A/results/covariance_index_check.json}.
+\item \textbf{Root and series certificates:} \path{reproduction/BRANCH_CONVENTION_CHECK/results/branch_convention_check.json} and \path{reproduction/INDEPENDENT_SERIES_SELF_CHECK/results/independent_series_self_check.json}.
+\item \textbf{Fixed-recombination sensitivity:} \path{reproduction/ZREC_SENSITIVITY/results/zrec_sensitivity.json}.
+\item \textbf{Scalar diagnostics:} \path{reproduction/CANDIDATE_A/results/scalar_mfp_scan.json} and \path{reproduction/CANDIDATE_A/results/scalar_at_minima_reviewed.json}.
+\end{itemize}
+
+\subsection{THETA30 numerical domain}
+For the theta=30 grid, the nested CMB fit uses h<1.10. All eleven grid evaluations converge internally, and the profile minimum is unchanged when recomputed with this bound. The independent same-domain diagnostic and complete execution records are archived in the artifact package. These broad optimizer coordinates are not interpreted as physical H0 estimates.
+
+\subsection{Validation scope}
+Executable assertions cover closure, the B-parameter round trip, per-probe references, effective decomposition, root continuity, independent series, anchor calibration, DMS and figure inputs. These checks verify declared internal consistency and do not replace scientific review. The independent background implementation agrees with the canonical solver to $4\times10^{-15}$ at the benchmark.

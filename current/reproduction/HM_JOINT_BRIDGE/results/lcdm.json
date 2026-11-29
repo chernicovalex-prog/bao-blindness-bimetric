@@ -1,0 +1,210 @@
+{
+  "schema": "hm_joint_bridge_v1",
+  "stage": "lcdm",
+  "scientific_status": "FOCUSED_COMPARATOR_NOT_HM_REPRODUCTION",
+  "mcmc": false,
+  "source_sha256": {
+    "CANDIDATE_A/src/core.py": "6636ea2520b5eaa5f9f6718cd7594c4bd77f918e9959a7e79c8a0876ad7735ae",
+    "CANDIDATE_A/src/probes/cmb.py": "2e3610718c6de1e5c5a0c83b149ed75a68fa376aee560d200e3f63882afe81c0",
+    "CANDIDATE_A/src/probes/bao.py": "790ac9b4fe8b0efb61d715a4d6d4f03b9eab43a9f00c7191c92a273e3489075e",
+    "CANDIDATE_A/src/probes/sne.py": "f5b32a12c5e9af4bc208ff3f9654574e6c22a7d72666c33b5bc2a20ae404af48",
+    "HM_JOINT_BRIDGE/hm_joint_bridge.py": "24165b4e8118afe9a37853e8213dee4a0af004e608714836aa4f7cb1542fa6b3",
+    "HM_JOINT_BRIDGE/merge_workers.py": "843cb6e7494257e70284c192d9d92d72232a0ae5a82e0c7de6da8b71d7c59b52",
+    "HM_JOINT_BRIDGE/FROZEN_JOINT_SPEC.md": "82f13c93c394bccecf75c38f506bae1ced8520bafe86db8040c96a70c91cd787"
+  },
+  "data_sha256": {
+    "CANDIDATE_A/data/desi_gaussian_bao_ALL_GCcomb_mean.txt": "e181b1107474b2e262221ba8115c06bb4d3bc7f0dc6af704620c355d78aae106",
+    "CANDIDATE_A/data/desi_gaussian_bao_ALL_GCcomb_cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+    "CANDIDATE_A/data/Pantheon+SH0ES.dat": "fae093350078bab9a23a25c8919367e46f4cad8d447e2d449f6dee66e1663cb4",
+    "CANDIDATE_A/data/Pantheon+SH0ES_STAT+SYS.cov": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc"
+  },
+  "best": {
+    "original_start": [
+      0.138,
+      0.7,
+      0.0224
+    ],
+    "start": [
+      0.138,
+      0.7,
+      0.0224
+    ],
+    "x": [
+      0.1411173866352402,
+      0.6839929112408246,
+      0.022506550195373787
+    ],
+    "fun": 1226.716102033954,
+    "success": true,
+    "status": 0,
+    "message": "Optimization terminated successfully.",
+    "nit": 140,
+    "nfev": 319,
+    "seconds": 5.6802895069122314,
+    "resume_note": null,
+    "result": {
+      "model": "LCDM",
+      "wm": 0.1411173866352402,
+      "h": 0.6839929112408246,
+      "wb": 0.022506550195373787,
+      "Om": 0.30163193733207333,
+      "OL": 0.6969383590753987,
+      "parts": {
+        "CMB": 2.723527460349193,
+        "BAO": 12.447455518989454,
+        "SNe": 1211.5451190546155
+      },
+      "total": 1226.716102033954,
+      "cmb_vector": [
+        1.7439319016931814,
+        301.7604086049134,
+        0.022506550195373787
+      ]
+    }
+  },
+  "runs": [
+    {
+      "original_start": [
+        0.142,
+        0.684,
+        0.0225
+      ],
+      "start": [
+        0.142,
+        0.684,
+        0.0225
+      ],
+      "x": [
+        0.1411173920800668,
+        0.6839928484823842,
+        0.02250655445648629
+      ],
+      "fun": 1226.7161020410572,
+      "success": true,
+      "status": 0,
+      "message": "Optimization terminated successfully.",
+      "nit": 134,
+      "nfev": 292,
+      "seconds": 5.291210651397705,
+      "resume_note": null,
+      "result": {
+        "model": "LCDM",
+        "wm": 0.1411173920800668,
+        "h": 0.6839928484823842,
+        "wb": 0.02250655445648629,
+        "Om": 0.30163200432145465,
+        "OL": 0.696938291823658,
+        "parts": {
+          "CMB": 2.7234572187393704,
+          "BAO": 12.447535937744934,
+          "SNe": 1211.545108884573
+        },
+        "total": 1226.7161020410572,
+        "cmb_vector": [
+          1.743931939547858,
+          301.760416730204,
+          0.02250655445648629
+        ]
+      }
+    },
+    {
+      "original_start": [
+        0.144,
+        0.676,
+        0.02237
+      ],
+      "start": [
+        0.144,
+        0.676,
+        0.02237
+      ],
+      "x": [
+        0.141117405601313,
+        0.6839927638424215,
+        0.02250654443302551
+      ],
+      "fun": 1226.7161020419728,
+      "success": true,
+      "status": 0,
+      "message": "Optimization terminated successfully.",
+      "nit": 130,
+      "nfev": 284,
+      "seconds": 5.482422828674316,
+      "resume_note": null,
+      "result": {
+        "model": "LCDM",
+        "wm": 0.141117405601313,
+        "h": 0.6839927638424215,
+        "wb": 0.02250654443302551,
+        "Om": 0.301632107872783,
+        "OL": 0.696938187918495,
+        "parts": {
+          "CMB": 2.723449562030341,
+          "BAO": 12.447559323545168,
+          "SNe": 1211.5450931563973
+        },
+        "total": 1226.7161020419728,
+        "cmb_vector": [
+          1.7439319988685265,
+          301.76040951926666,
+          0.02250654443302551
+        ]
+      }
+    },
+    {
+      "original_start": [
+        0.138,
+        0.7,
+        0.0224
+      ],
+      "start": [
+        0.138,
+        0.7,
+        0.0224
+      ],
+      "x": [
+        0.1411173866352402,
+        0.6839929112408246,
+        0.022506550195373787
+      ],
+      "fun": 1226.716102033954,
+      "success": true,
+      "status": 0,
+      "message": "Optimization terminated successfully.",
+      "nit": 140,
+      "nfev": 319,
+      "seconds": 5.6802895069122314,
+      "resume_note": null,
+      "result": {
+        "model": "LCDM",
+        "wm": 0.1411173866352402,
+        "h": 0.6839929112408246,
+        "wb": 0.022506550195373787,
+        "Om": 0.30163193733207333,
+        "OL": 0.6969383590753987,
+        "parts": {
+          "CMB": 2.723527460349193,
+          "BAO": 12.447455518989454,
+          "SNe": 1211.5451190546155
+        },
+        "total": 1226.716102033954,
+        "cmb_vector": [
+          1.7439319016931814,
+          301.7604086049134,
+          0.022506550195373787
+        ]
+      }
+    }
+  ],
+  "resume_notes": [
+    null,
+    null,
+    null
+  ],
+  "worker_tags": [
+    "lcdm_v2_0",
+    "lcdm_v2_1",
+    "lcdm_v2_2"
+  ],
+  "merge_rule": "minimum total chi2 among completed converged workers"
+}

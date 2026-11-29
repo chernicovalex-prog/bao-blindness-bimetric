@@ -1,0 +1,73 @@
+{
+  "all_checks_true": true,
+  "checks": {
+    "HM_zCMB_0.023_delta_2.69": true,
+    "integral_only_Om_0.346": true,
+    "integral_only_delta_6.33": true,
+    "selection_only_delta_3.10": true,
+    "zCMB_full_Om_0.347": true,
+    "zCMB_full_delta_6.50": true
+  },
+  "command": "python3 sne_variants.py",
+  "completed_utc": "2026-11-28T14:56:39.624777+00:00",
+  "rows": [
+    {
+      "N": 1588,
+      "Omega_m_bimetric": 0.30435471968447586,
+      "Omega_m_lcdm": 0.34699408546767074,
+      "chi2_bimetric": 1439.5565485022962,
+      "chi2_lcdm_min": 1433.060251712799,
+      "delta_chi2": 6.496296789497137,
+      "integral_column": "zCMB",
+      "name": "zCMB_selection_zCMB_integral",
+      "selection_column": "zCMB",
+      "selection_cut": 0.01
+    },
+    {
+      "N": 1590,
+      "Omega_m_bimetric": 0.30435471968447586,
+      "Omega_m_lcdm": 0.34638255404010815,
+      "chi2_bimetric": 1439.8148157037795,
+      "chi2_lcdm_min": 1433.4876326806843,
+      "delta_chi2": 6.327183023095131,
+      "integral_column": "zCMB",
+      "name": "zHD_selection_zCMB_integral",
+      "selection_column": "zHD",
+      "selection_cut": 0.01
+    },
+    {
+      "N": 1588,
+      "Omega_m_bimetric": 0.30435471968447586,
+      "Omega_m_lcdm": 0.33225685355195617,
+      "chi2_bimetric": 1399.7106104828417,
+      "chi2_lcdm_min": 1396.61574607715,
+      "delta_chi2": 3.0948644056916237,
+      "integral_column": "zHD",
+      "name": "zCMB_selection_zHD_integral",
+      "selection_column": "zCMB",
+      "selection_cut": 0.01
+    },
+    {
+      "N": 1367,
+      "Omega_m_bimetric": 0.30435471968447586,
+      "Omega_m_lcdm": 0.3310075778279471,
+      "chi2_bimetric": 1211.3825054056942,
+      "chi2_lcdm_min": 1208.6952388882637,
+      "delta_chi2": 2.687266517430544,
+      "integral_column": "zHD",
+      "name": "zCMB_selection_zHD_integral_HM_cut",
+      "selection_column": "zCMB",
+      "selection_cut": 0.023
+    }
+  ],
+  "schema": "SNE_VARIANTS_V1",
+  "scientific_pass": false,
+  "source_sha256": {
+    "data/Pantheon+SH0ES.dat": "fae093350078bab9a23a25c8919367e46f4cad8d447e2d449f6dee66e1663cb4",
+    "data/Pantheon+SH0ES_STAT+SYS.cov": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+    "src/core.py": "6636ea2520b5eaa5f9f6718cd7594c4bd77f918e9959a7e79c8a0876ad7735ae",
+    "src/probes/sne.py": "f5b32a12c5e9af4bc208ff3f9654574e6c22a7d72666c33b5bc2a20ae404af48",
+    "src/sne_variants.py": "2d4a0436fd7db53ed95eeb935ac0e92ec4d9c721c2c6eea26bddd64a1ed34428"
+  },
+  "status": "COMPLETE_SNE_VARIANTS"
+}
