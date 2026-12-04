@@ -1,29 +1,33 @@
-# The Högås–Mörtsell Anchor, Decomposed
+# The Högås–Mörtsell Anchor, Decomposed — final package
 
-**Current public prerelease — November 2026.**  
-**Research preview; not peer reviewed.**
+## Authoritative files
 
-## Read the current work
+- `H-M_Anchor_Decomposed_prerelease.pdf` — final article, 29 pages.
+- `H-M_Anchor_Decomposed.z01` — first part of the split reproduction archive.
+- `H-M_Anchor_Decomposed (1).zip` — second part of the split reproduction archive.
 
-**[H-M_Anchor_Decomposed_prerelease.pdf](H-M_Anchor_Decomposed_prerelease.pdf)** is the current reading copy of *The Högås–Mörtsell Anchor, Decomposed: A Per-Probe Analysis of the Bimetric Cosmological Benchmark* by Aleksandr Chernikov.
+The split archive is the authoritative reproduction bundle. The older `current/` tree is historical material and must not be used as the final version.
 
-The manuscript decomposes the bimetric benchmark across DESI DR2 BAO, Pantheon+ supernovae and a conditional compressed-CMB background diagnostic, and examines a scalar gradient-instability diagnostic. A good background fit is not presented as proof of viability or model preference.
+## Verification
 
-The compressed-CMB transfer is conditional on its stated GR-calibrated convention. A full perturbation-level bimetric CMB calculation and a full reconstruction of every H&M convention are outside this prerelease.
+- ZIP entries after merging: 761.
+- Manifest: 760/760 files verified.
+- ZIP CRC: PASS.
+- Clean unpack QA: package 141/141, editorial 65/65, language 25/25, extended 44/44, hygiene 11/11.
+- Reproduction paths: 28/28.
+- Common reproduction files unchanged: 720.
+- Python sources parsed: 62 files, 9845 lines.
+- LaTeX rebuild: RC=0, 29 pages, no unresolved references or missing citations.
+- Visual QA: 29/29 pages.
 
-## Repository layout
+## Merging the split archive
 
-- [`current/`](current/README.md) — current LaTeX sources, Python implementation, declared outputs and reproduction instructions.
-- [`archive/`](archive/README.md) — historical articles and code, separated by exact version and by article–code pairing.
-- [`CITATION.cff`](CITATION.cff) — citation metadata for the current public prerelease.
-- [`SHA256SUMS.txt`](SHA256SUMS.txt) — checksums for the principal public artifacts.
+Download both parts into one directory, then run:
 
-The current public entry point deliberately carries no internal revision number. PDF is the maintained reading format; no DOCX export is maintained.
+```bash
+zip -s 0 "H-M_Anchor_Decomposed (1).zip" -O H-M_Anchor_Decomposed_full.zip
+```
 
-## Scientific status
+The merged archive has SHA-256:
 
-This is a reproducible research preview, not a claim of final scientific acceptance. Numerical assertions and figure checks support the declared computational package; they do not replace scientific review.
-
-## License and data
-
-Code is released under the MIT License. DESI DR2 BAO and Pantheon+ inputs retain their original terms. Large Pantheon+ files are fetched from the official public release by a SHA-256-pinned downloader rather than duplicated in Git. No credentials, internal diaries or working journals are included in the current package.
+`96efc9d25956e103da3f3b96cb884e6d9ccf1fee3e65c7675fe3fe0b4c939bfd`
