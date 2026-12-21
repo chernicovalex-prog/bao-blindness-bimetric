@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: "Cite the dated public prerelease; a version-specific DOI is assigned only after the corresponding Zenodo publication."
+message: "Version 1.1 contains the edited article and corrected reproduction package; scientific numerical results are unchanged."
 title: "The Högås–Mörtsell Anchor, Decomposed: A Per-Probe Analysis of the Bimetric Cosmological Benchmark"
 abstract: >-
-  Public research preview of a per-probe analysis of the Högås–Mörtsell bimetric cosmological benchmark using DESI DR2 BAO, Pantheon+ supernovae and a conditional compressed-CMB background diagnostic, together with a scalar gradient-instability diagnostic. The package includes the manuscript, LaTeX sources, Python code, declared results and reproduction instructions. It is not peer reviewed and does not claim final scientific acceptance. Compressed CMB remains conditional on the stated GR-calibrated convention; a full perturbation-level bimetric CMB calculation is outside this prerelease.
+  Edited per-probe analysis of the Högås–Mörtsell bimetric cosmological benchmark using DESI DR2 BAO, Pantheon+ supernovae and a conditional compressed-CMB background diagnostic, together with a scalar gradient-instability diagnostic. Version 1.1 clarifies the H&M anchor and likelihood provenance and corrects minor packaging and QA inaccuracies. The package includes the manuscript, LaTeX sources, Python code, declared results and reproduction instructions. It is not peer reviewed. Compressed CMB remains conditional on the stated GR-calibrated convention; full perturbation-level and nonlinear viability calculations are outside the present scope.
 authors:
   - family-names: Chernikov
     given-names: Aleksandr
     orcid: "https://orcid.org/0009-0008-8950-9888"
-version: prerelease-2026-11-30
-date-released: 2026-11-30
+version: "1.1"
+date-released: 2026-12-21
 repository-code: "https://github.com/chernicovalex-prog/bao-blindness-bimetric"
 license: MIT
 keywords:
@@ -19,7 +19,6 @@ keywords:
   - compressed CMB
   - gradient instability
   - reproducibility
-  - research preview
 preferred-citation:
   type: article
   title: "The Högås–Mörtsell Anchor, Decomposed: A Per-Probe Analysis of the Bimetric Cosmological Benchmark"
@@ -28,7 +27,7 @@ preferred-citation:
       given-names: Aleksandr
       orcid: "https://orcid.org/0009-0008-8950-9888"
   year: 2026
-  date-published: 2026-11-30
-  version: "prerelease-2026-11-30"
+  date-published: 2026-12-21
+  version: "1.1"
   url: "https://github.com/chernicovalex-prog/bao-blindness-bimetric"
-  notes: "Public research preview, not peer reviewed. Existing Zenodo DOIs identify earlier archived versions; use the version-specific DOI displayed by Zenodo for this release after publication."
+  notes: "Version 1.1, not peer reviewed. Use the version-specific Zenodo DOI displayed for this release."

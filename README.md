@@ -1,33 +1,25 @@
-# The Högås–Mörtsell Anchor, Decomposed — final package
+# The Högås–Mörtsell Anchor, Decomposed — version 1.1
 
-## Authoritative files
+Edited article and corrected reproduction package. Scientific numerical results and numerical algorithms are unchanged.
 
-- `H-M_Anchor_Decomposed_prerelease.pdf` — final article, 29 pages.
-- `H-M_Anchor_Decomposed.z01` — first part of the split reproduction archive.
-- `H-M_Anchor_Decomposed (1).zip` — second part of the split reproduction archive.
+## Authoritative files for v1.1
 
-The split archive is the authoritative reproduction bundle. The older `current/` tree is historical material and must not be used as the final version.
+- `H-M_Anchor_Decomposed_v1.1.pdf` — edited article, 30 pages.
+- `H-M_Anchor_Decomposed_v1.1.zip` — complete article and reproduction bundle in one archive; no split parts are required.
+- `H-M_Anchor_Decomposed_v1.1_arxiv_source.zip` — LaTeX source, bibliography and figures.
+
+The release notes describe the clarified H&M anchor and likelihood provenance, the statistical roadmap, the earlier CMB-transfer definition and the minor code/package corrections. The older `current/` tree and the v1.0.0 release are historical material, not the edited v1.1 package.
 
 ## Verification
 
-- ZIP entries after merging: 761.
-- Manifest: 760/760 files verified.
-- ZIP CRC: PASS.
-- Clean unpack QA: package 141/141, editorial 65/65, language 25/25, extended 44/44, hygiene 11/11.
-- Reproduction paths: 28/28.
-- Common reproduction files unchanged: 720.
-- Python sources parsed: 62 files, 9845 lines.
-- LaTeX rebuild: RC=0, 29 pages, no unresolved references or missing citations.
-- Visual QA: 29/29 pages.
+- Clean-unpack package QA: 142/142 PASS.
+- Editorial QA: 65/65 PASS.
+- Language QA: 25/25 PASS.
+- Extended review QA: 44/44 PASS.
+- Figure 4: 19/19 PASS.
+- ZIP CRC and all 763 manifest hashes: PASS.
+- 734 inherited files are byte-identical to v1.0.0; three required scalar-evidence files were added.
 
-## Merging the split archive
+## Package use
 
-Download both parts into one directory, then run:
-
-```bash
-zip -s 0 "H-M_Anchor_Decomposed (1).zip" -O H-M_Anchor_Decomposed_full.zip
-```
-
-The merged archive has SHA-256:
-
-`96efc9d25956e103da3f3b96cb884e6d9ccf1fee3e65c7675fe3fe0b4c939bfd`
+Download `H-M_Anchor_Decomposed_v1.1.zip` and unpack it directly. No merge command is needed. To rebuild the article, run `tectonic main.tex` in `article/source/`. The numerical reproduction route is documented in `reproduction/CANDIDATE_A/README.md`.
