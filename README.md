@@ -1,8 +1,14 @@
-# The Högås–Mörtsell Anchor, Decomposed — version 1.1
+# The Högås–Mörtsell Anchor, Decomposed — version 1.1.1
 
 Edited article and corrected reproduction package. Scientific numerical results and numerical algorithms are unchanged.
 
-## Authoritative files for v1.1
+## Current public release
+
+- GitHub: [`v1.1.1`](https://github.com/chernicovalex-prog/bao-blindness-bimetric/releases/tag/v1.1.1) — accepted Gravcos journal package.
+- Zenodo: [`10.5281/zenodo.25543358`](https://doi.org/10.5281/zenodo.25543358) — linked version v1.1.1.
+- Status: **PREPARED FOR SUBMISSION — NOT YET SUBMITTED**; no submission ID exists.
+
+## Authoritative full reproduction bundle (v1.1.0)
 
 - `H-M_Anchor_Decomposed_v1.1.pdf` — edited article, 30 pages.
 - `H-M_Anchor_Decomposed_v1.1.zip` — complete article and reproduction bundle in one archive; no split parts are required.
@@ -31,6 +37,7 @@ The journal package was cleanly compiled and visually checked. Text, sources and
 - ZIP CRC and all 763 manifest hashes: PASS.
 - 734 inherited files are byte-identical to v1.0.0; three required scalar-evidence files were added.
 - Journal package: clean compilation RC=0/0, no overfull/underfull or unresolved references, ZIP CRC PASS and identical text after unpacking.
+- Public release v1.1.1: all six release assets were independently downloaded and their SHA-256 values matched.
 
 ## Package use
 
