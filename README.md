@@ -8,13 +8,13 @@ Edited article and corrected reproduction package. Scientific numerical results 
 - Zenodo: [`10.5281/zenodo.25543358`](https://doi.org/10.5281/zenodo.25543358) — linked version v1.1.1.
 - Status: **PREPARED FOR SUBMISSION — NOT YET SUBMITTED**; no submission ID exists.
 
-## Authoritative full reproduction bundle (v1.1.0)
+## Previous full reproduction bundle (v1.1.0)
 
 - `H-M_Anchor_Decomposed_v1.1.pdf` — edited article, 30 pages.
 - `H-M_Anchor_Decomposed_v1.1.zip` — complete article and reproduction bundle in one archive; no split parts are required.
 - `H-M_Anchor_Decomposed_v1.1_arxiv_source.zip` — LaTeX source, bibliography and figures.
 
-The release notes describe the clarified H&M anchor and likelihood provenance, the statistical roadmap, the earlier CMB-transfer definition and the minor code/package corrections. The older `current/` tree and the v1.0.0 release are historical material, not the edited v1.1 package.
+These notes and the linked v1.1.0 files belong to the previous full reproduction release. They are preserved for history and do not describe the current v1.1.1 journal package. The older `current/` tree and the v1.0.0 release are also historical material.
 
 ## Gravcos submission package — prepared, not submitted
 
@@ -39,8 +39,8 @@ The journal package was cleanly compiled and visually checked. Text, sources and
 - Journal package: clean compilation RC=0/0, no overfull/underfull or unresolved references, ZIP CRC PASS and identical text after unpacking.
 - Public release v1.1.1: all six release assets were independently downloaded and their SHA-256 values matched.
 
-## Package use
+## Using the previous full bundle (v1.1.0)
 
-Download `H-M_Anchor_Decomposed_v1.1.zip` and unpack it directly for the full reproduction bundle. No merge command is needed. To rebuild the earlier article, run `tectonic main.tex` in `article/source/`. The numerical reproduction route is documented in `reproduction/CANDIDATE_A/README.md`.
+Download `H-M_Anchor_Decomposed_v1.1.zip` and unpack it directly for the previous full reproduction bundle. No merge command is needed. To rebuild the earlier article, run `tectonic main.tex` in `article/source/`. The numerical reproduction route is documented in `reproduction/CANDIDATE_A/README.md`.
 
-For the journal submission route, use `submission/Gravcos/BUILD.md` inside the journal ZIP and read `submission/Gravcos/SUBMISSION_STATUS.md` before any external status update.
+For the current journal submission route, use `submission/Gravcos/BUILD.md` inside the journal ZIP and read `submission/Gravcos/SUBMISSION_STATUS.md` before any external status update.
