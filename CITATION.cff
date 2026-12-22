@@ -1,14 +1,15 @@
 cff-version: 1.2.0
-message: "Version 1.1 contains the edited article and corrected reproduction package; scientific numerical results are unchanged."
+message: "Version 1.1.1 contains the accepted Gravcos journal package and preserves the corrected reproduction package; scientific numerical results are unchanged."
 title: "The Högås–Mörtsell Anchor, Decomposed: A Per-Probe Analysis of the Bimetric Cosmological Benchmark"
+doi: "10.5281/zenodo.25543358"
 abstract: >-
-  Edited per-probe analysis of the Högås–Mörtsell bimetric cosmological benchmark using DESI DR2 BAO, Pantheon+ supernovae and a conditional compressed-CMB background diagnostic, together with a scalar gradient-instability diagnostic. Version 1.1 clarifies the H&M anchor and likelihood provenance and corrects minor packaging and QA inaccuracies. The package includes the manuscript, LaTeX sources, Python code, declared results and reproduction instructions. It is not peer reviewed. Compressed CMB remains conditional on the stated GR-calibrated convention; full perturbation-level and nonlinear viability calculations are outside the present scope.
+  Edited per-probe analysis of the Högås–Mörtsell bimetric cosmological benchmark using DESI DR2 BAO, Pantheon+ supernovae and a conditional compressed-CMB background diagnostic, together with a scalar gradient-instability diagnostic. Version 1.1.1 preserves the H&M anchor and likelihood clarifications and adds the accepted Gravcos journal package, editable sources, Online Resource 1 and final cover letter. It is not peer reviewed and is prepared for submission, not yet submitted. Compressed CMB remains conditional on the stated GR-calibrated convention; full perturbation-level and nonlinear viability calculations are outside the present scope.
 authors:
   - family-names: Chernikov
     given-names: Aleksandr
     orcid: "https://orcid.org/0009-0008-8950-9888"
-version: "1.1"
-date-released: 2026-12-21
+version: "1.1.1"
+date-released: 2026-12-22
 repository-code: "https://github.com/chernicovalex-prog/bao-blindness-bimetric"
 license: MIT
 keywords:
@@ -27,7 +28,8 @@ preferred-citation:
       given-names: Aleksandr
       orcid: "https://orcid.org/0009-0008-8950-9888"
   year: 2026
-  date-published: 2026-12-21
-  version: "1.1"
+  date-published: 2026-12-22
+  version: "1.1.1"
+  doi: "10.5281/zenodo.25543358"
   url: "https://github.com/chernicovalex-prog/bao-blindness-bimetric"
-  notes: "Version 1.1, not peer reviewed. Use the version-specific Zenodo DOI displayed for this release."
+  notes: "Version 1.1.1, not peer reviewed. Prepared for submission to Gravitation and Cosmology, not yet submitted. Use the version-specific Zenodo DOI displayed for this release."

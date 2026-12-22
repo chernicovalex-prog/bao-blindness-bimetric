@@ -9,6 +9,12 @@
 - Submission ID: none.
 - Submission date: not yet submitted.
 
+## Current public version
+
+- GitHub release: [`v1.1.1`](https://github.com/chernicovalex-prog/bao-blindness-bimetric/releases/tag/v1.1.1).
+- Zenodo version: [`v1.1.1`](https://doi.org/10.5281/zenodo.25543358).
+- Version-specific Zenodo DOI: `10.5281/zenodo.25543358`.
+
 ## Exact package
 
 - File: `Gravcos_A_v1.1_journal_submission.zip`.
@@ -16,11 +22,11 @@
 - Main PDF: 16 pages, Times New Roman 10pt.
 - Online Resource 1: 9 A4 pages.
 
-## Existing public preprint records
+## Earlier public preprint records
 
 - v1.1.0: https://doi.org/10.5281/zenodo.25481520
 - v1.0.0: https://doi.org/10.5281/zenodo.24835509
-- Both records are marked MIT License (SPDX: MIT) in their metadata.
+- Existing records are marked MIT License (SPDX: MIT) in their metadata.
 - These are author-preprint/repository records, not peer-reviewed journal publications.
 
 If the manuscript is published, the repository records will be updated with the published article's DOI and a link to the Version of Record. The status must change to `Submitted` only after actual submission confirmation, and to `Published` only after publication.
